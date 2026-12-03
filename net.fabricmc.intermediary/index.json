@@ -1306,6 +1306,20 @@
         },
         {
             "recommended": true,
+            "releaseTime": "2025-10-30T16:49:06+00:00",
+            "requires": [
+                {
+                    "equals": "26.4-rc-1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "99b41f59c9eb307d5152592ee3400c4209fbf8edc5ae60e86f0cae336abfd95d",
+            "type": "release",
+            "version": "26.4-rc-1",
+            "volatile": true
+        },
+        {
+            "recommended": true,
             "releaseTime": "2025-10-28T15:46:26+00:00",
             "requires": [
                 {
