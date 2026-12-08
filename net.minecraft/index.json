@@ -4,1383 +4,1389 @@
     "uid": "net.minecraft",
     "versions": [
         {
+            "recommended": true,
+            "releaseTime": "2026-12-08T09:55:40+00:00",
+            "sha256": "df34e4444004e515450df8eca79e548cf24d6a42d48b62078558fce58f3633e2",
+            "type": "release",
+            "version": "26.4"
+        },
+        {
             "releaseTime": "2026-12-07T15:21:27+00:00",
-            "sha256": "d4db64fc407efc989d826dfa42a684983457e63d0818cba828d1a210477e5fe1",
+            "sha256": "76feda551bf03fe56b620e690a0e113b7089970d1215f1c82da463b6326bdd97",
             "type": "snapshot",
             "version": "26.4-rc-2"
         },
         {
             "releaseTime": "2026-12-03T12:29:10+00:00",
-            "sha256": "813cebcd6e1cd64b857313ec7ad880dcdbb1ffca49d98847374eaed6cd17f8ea",
+            "sha256": "8bb8e2386a2693d98a7c7a7b26985241065edc31394779420e3f719f48ae8207",
             "type": "snapshot",
             "version": "26.4-rc-1"
         },
         {
             "releaseTime": "2026-12-01T13:01:32+00:00",
-            "sha256": "e4d0ddb694abd474eeb2983b48ac27931cd8af4e0e96cfe069d5cd29a277fdba",
+            "sha256": "ae85367c936892ec71317a6c4d6e7eb045eb889812d02f1a26913657051a77e9",
             "type": "snapshot",
             "version": "26.4-pre-3"
         },
         {
             "releaseTime": "2026-11-27T10:00:38+00:00",
-            "sha256": "b8fd8c5ffff478d6880253824ebb6a246e4dc61d8659c5b03bb4a034b31b15f0",
+            "sha256": "475c736558263bcfc4c781ffdd5f50b9eaf90eb621ecdc0cb1e22848167d9b61",
             "type": "snapshot",
             "version": "26.4-pre-2"
         },
         {
             "releaseTime": "2026-11-24T12:48:31+00:00",
-            "sha256": "3756dbc1c239a48690881d97b2999dfc412f99c97d9413462a735e042faf107c",
+            "sha256": "e3bbd97811233e8bc1f7af3ff0d9f913f81167403ca56449a900e22b5ea7c756",
             "type": "snapshot",
             "version": "26.4-pre-1"
         },
         {
             "releaseTime": "2026-11-17T16:02:02+00:00",
-            "sha256": "c9d61679f6568175352c432ce53268fbd81ee0accafc3c3138889cfbdcfc0f5e",
+            "sha256": "746878ab9a58304cb33d7e78ed41b947f9b0dea04fd5016d125a9c62b60f1e3e",
             "type": "snapshot",
             "version": "26.4-snapshot-10"
         },
         {
             "releaseTime": "2026-11-17T12:58:45+00:00",
-            "sha256": "09b9eee218c3517b77e6a610998755356d1943506d3fc0d83855c7ad3d9c1866",
+            "sha256": "3f906d13f4f91ed07eb8e344a0e4cc9598002b97dd3c58013bd202ceefacdf28",
             "type": "snapshot",
             "version": "26.4-snapshot-9"
         },
         {
             "releaseTime": "2026-11-10T14:20:05+00:00",
-            "sha256": "f7864175c983db6d50edb3017825c592e3536b66fc67841c1fa151166281141e",
+            "sha256": "22f43a508cd155843ba1dafb194ee5f80a64b1f7ef1ec69da6920ee685d299b2",
             "type": "snapshot",
             "version": "26.4-snapshot-8"
         },
         {
             "releaseTime": "2026-11-03T13:08:56+00:00",
-            "sha256": "04c11a05dda29c34670ee55f04b43cf7b885aa29c56a596f37d59d3376e089c5",
+            "sha256": "361514c802d477b037c55b43785a2af0ac37ab945372ad6ade41dd2e1c3e9c71",
             "type": "snapshot",
             "version": "26.4-snapshot-7"
         },
         {
             "releaseTime": "2026-10-27T13:40:29+00:00",
-            "sha256": "33ccb3b3c9c56c23eb274f8e373f4c402b31aa30a8299e58062274ea65a69f9c",
+            "sha256": "671f399a9b61de0e46e60312e744a0ceecfa9f6909621c2d163d30dc54dbdcd2",
             "type": "snapshot",
             "version": "26.4-snapshot-6"
         },
         {
             "releaseTime": "2026-10-20T12:15:06+00:00",
-            "sha256": "d225591d03fc2930f16d6cfadc84b708a1a87516242469f1e082cae86405b6db",
+            "sha256": "bcbda17ad1e57f00f78bccf6a9aa6162a9987b1e38d4fd29ba3080746eded09e",
             "type": "snapshot",
             "version": "26.4-snapshot-5"
         },
         {
             "releaseTime": "2026-10-13T12:05:46+00:00",
-            "sha256": "429bec4e57aee8b67029f384a66b15275bd248cc2167d917d7f69d4a31ca1efe",
+            "sha256": "f93a79268b32d1ccd6917ab430bb2ca64f1b6077975cb7c64f01d270b954e37f",
             "type": "snapshot",
             "version": "26.4-snapshot-4"
         },
         {
             "releaseTime": "2026-10-06T12:54:26+00:00",
-            "sha256": "2e13e4f9f7bcb4b5eeedf5c3e1aac7bb25294ae1996eed5fe83375d6f36104c0",
+            "sha256": "14eeef700118fb7b6eefe996d981006a4566b1e68e04b3ad3de85520a57eecf4",
             "type": "snapshot",
             "version": "26.4-snapshot-3"
         },
         {
             "releaseTime": "2026-09-29T11:32:57+00:00",
-            "sha256": "c3336c6fb7c63136bfb8a2ac396b81989ca4a255b4b2729e4aa721b86f48d143",
+            "sha256": "956a08ff454bce471e4fd0bf0e95d7241df08f5045a32b06026858cfe6337809",
             "type": "snapshot",
             "version": "26.4-snapshot-2"
         },
         {
             "releaseTime": "2026-09-22T13:38:53+00:00",
-            "sha256": "6229693d8e5f435b0b18848fa96e073b212cbcdcb878087f2c6de7356854f34b",
+            "sha256": "037d6e2e01d37333454d3b5ec5602b24ad875734484b09afcad2e5d315d94dca",
             "type": "snapshot",
             "version": "26.4-snapshot-1"
         },
         {
-            "recommended": true,
             "releaseTime": "2026-09-15T11:23:02+00:00",
-            "sha256": "a3c08f4c733f956c639c470cbf9b9c90efd59f2c197f415511ff46bb4deb2150",
+            "sha256": "f1ee261d6609307e7a83c4782c61eb7c377f62759e2995d37f3189a77c8edf5c",
             "type": "release",
             "version": "26.3"
         },
         {
             "releaseTime": "2026-09-14T12:58:38+00:00",
-            "sha256": "a19accc6a2f185534f8f66c9f2be6d9dfd8bd5cfb52e05186270c15dc55b74f8",
+            "sha256": "72f8f72a053e1d03176c98d12d80bbaeea1590e3cad6e7f89bcc92bd93caa224",
             "type": "snapshot",
             "version": "26.3-rc-3"
         },
         {
             "releaseTime": "2026-09-11T10:34:40+00:00",
-            "sha256": "fa4538ddd203c8b786a3a49ca0c338064086c14486163bd7979476ce46759d44",
+            "sha256": "10b40e16e77d1718f0dcb296f12e1f17073d2ffedace90979981dd08cd6e026f",
             "type": "snapshot",
             "version": "26.3-rc-2"
         },
         {
             "releaseTime": "2026-09-10T11:28:25+00:00",
-            "sha256": "b79f6de621ee33c2c6ba0b326fdd8d612a3b7fdfcf620582f363f303922908b7",
+            "sha256": "abe796d5054e9087b7f815f0f6b70fed733c2e2f66c4f39f7558190d08c14e09",
             "type": "snapshot",
             "version": "26.3-rc-1"
         },
         {
             "releaseTime": "2026-09-08T13:04:44+00:00",
-            "sha256": "7278c76355108a5afd0f6a928153c52c49bf9d44e6c45313e0049bfd4a6825eb",
+            "sha256": "e0b8bf05a39e94601356d5641273e8e2e90c3f63d527fe5e4d5d093ab324a165",
             "type": "snapshot",
             "version": "26.3-pre-3"
         },
         {
             "releaseTime": "2026-09-04T11:54:52+00:00",
-            "sha256": "94588c6eb19503503a4b09d79a962dc313ad2805597661cae2c9fcce1456a64b",
+            "sha256": "12dabaddefc3f0ecf2d23b0b3bdc06c72167026bea86ccbc9fd959715abdabe4",
             "type": "snapshot",
             "version": "26.3-pre-2"
         },
         {
             "releaseTime": "2026-09-01T11:29:01+00:00",
-            "sha256": "d6a57874a088689546df97cf7f1fa29d108d5cf5681fb24b90299633e00d64ed",
+            "sha256": "c9267c3c6f325dbee0cd70051f3e22bf2c032300be2a5a2d5e94961cabeb12b5",
             "type": "snapshot",
             "version": "26.3-pre-1"
         },
         {
             "releaseTime": "2026-08-25T12:53:43+00:00",
-            "sha256": "65ba8c5f363b10ed6adc8eacb7193111310a99d58597992fd6ec9cf90404e05b",
+            "sha256": "90f0b9c038ae46d181d26a2a9f955c041a951cd769767955f44c22567152d243",
             "type": "snapshot",
             "version": "26.3-snapshot-10"
         },
         {
             "releaseTime": "2026-08-17T11:46:16+00:00",
-            "sha256": "4957d79ccbbf0e9f7a7d4d84bca8c90728a6d4c0ec1a3df442e6423c359940d4",
+            "sha256": "b617a181c2f92808bc485dc4f5a8be5cf92b1ee9ef8b9a9051fd9a9a789c7b18",
             "type": "snapshot",
             "version": "26.3-snapshot-9"
         },
         {
             "releaseTime": "2026-08-12T09:39:37+00:00",
-            "sha256": "324e194ecd32b4f925eab446c0e2a01b13703878bb08eedeccaaf2b3a71382c1",
+            "sha256": "9043d7a077a09fb08a11690e9b914abcefc7724817143cd7fc1d2ee422da4a02",
             "type": "snapshot",
             "version": "26.3-snapshot-8"
         },
         {
             "releaseTime": "2026-08-04T11:49:07+00:00",
-            "sha256": "6a5c437bbff9933982c54ad1195d24b7a79252dbebbd040cca15171cf701283f",
+            "sha256": "49f28a98a79036b868f98e4333ca19835919ea54d5fdf47bdf41ca4979649939",
             "type": "snapshot",
             "version": "26.3-snapshot-7"
         },
         {
             "releaseTime": "2026-07-28T12:25:51+00:00",
-            "sha256": "880810d5b3fc0580678429df771cd9b66951a879c78e9fd3fd357a3e4b42ec88",
+            "sha256": "92dffd40c9c9c189b16cc817658a78a214658f2dce4aef4458315220fc14bbcb",
             "type": "snapshot",
             "version": "26.3-snapshot-6"
         },
         {
             "releaseTime": "2026-07-21T11:45:42+00:00",
-            "sha256": "93e89c7b75a09019d93bb58d959f665cf64397c613b7a1f6c9795242f520193c",
+            "sha256": "9fb07ea48fdc417410e343c4a6fc94b0271ec93b2cde686c23b950c86d318e6b",
             "type": "snapshot",
             "version": "26.3-snapshot-5"
         },
         {
             "releaseTime": "2026-07-16T13:59:30+00:00",
-            "sha256": "e556cabe0293949e8be7406efff4172299ea40dbff7a10111e51ccaa40c41a9b",
+            "sha256": "b852d28f2910ecea9da02f208772650c3943b93a94c6baf833d0fe02fa49281e",
             "type": "snapshot",
             "version": "26.3-snapshot-4"
         },
         {
             "releaseTime": "2026-07-07T12:03:01+00:00",
-            "sha256": "f21819ccc072581726c5b92ea7e14706390a1e3edef8e1eaa02525b74af1064d",
+            "sha256": "137b7969efdf0a16c6a5e8dc666ad19b90bb22a5316300d994ea61717613c108",
             "type": "snapshot",
             "version": "26.3-snapshot-3"
         },
         {
             "releaseTime": "2026-06-30T12:45:43+00:00",
-            "sha256": "d01e7712ab8601076d6bed3253abb5faca169ab1a685344250ac002206595f96",
+            "sha256": "e1ed01eade18aa8a619381cea5106064e2d1f277d0f452eee1d0123530853389",
             "type": "snapshot",
             "version": "26.3-snapshot-2"
         },
         {
             "releaseTime": "2026-06-23T11:57:02+00:00",
-            "sha256": "ff00ed90b5348447fc658079934f8be6dd4296ac1343538ad63e7169a3ed13c5",
+            "sha256": "8b40778091cbb66f1408731bf1d7c67489853c11208daeda3891671dd71daf72",
             "type": "snapshot",
             "version": "26.3-snapshot-1"
         },
         {
             "releaseTime": "2026-06-16T12:03:33+00:00",
-            "sha256": "f227555a81e50a59f418f10f68a25ccfdceb7b65207a70b9af1b1e341ffae89b",
+            "sha256": "4f352573361fc816184f552ea4210b973534fc1a551e6e5037c1ce7ecfb0c2f4",
             "type": "release",
             "version": "26.2"
         },
         {
             "releaseTime": "2026-06-12T11:32:28+00:00",
-            "sha256": "1c941f448c77e21f1efb5893a96d669b18d80107761c2f578a34401c47f5a31d",
+            "sha256": "5328314313fe7a38842d3d3c610f6a7950f04a783c9ca139e5794c1d6047b375",
             "type": "snapshot",
             "version": "26.2-rc-2"
         },
         {
             "releaseTime": "2026-06-11T11:57:50+00:00",
-            "sha256": "f16544061fdd1cfd293c2a4b9dfa633a264de72b8a65a7b653cf3335c2088b54",
+            "sha256": "7783120422d70965f46d51ebfe59c0657e1110c638aba0a06aa33de30040d0f6",
             "type": "snapshot",
             "version": "26.2-rc-1"
         },
         {
             "releaseTime": "2026-06-10T12:20:24+00:00",
-            "sha256": "bc48afd17b78b6df115ac41d4558a1289e036051f90dc9dc7c21b859885d03b3",
+            "sha256": "8d046e8a0cf06f060b11f470e4d0e16c40d87192588dfd4943670bf079036cd2",
             "type": "snapshot",
             "version": "26.2-pre-6"
         },
         {
             "releaseTime": "2026-06-08T13:04:25+00:00",
-            "sha256": "5987c0cd9ed8ab2efe9a355638c29e9b6f8cf05a45de18badc75eb25f3ce7941",
+            "sha256": "fbfab451393953ce5ed5fcceef2407f70bdcf76d0e8cbc2d001de596b1316792",
             "type": "snapshot",
             "version": "26.2-pre-5"
         },
         {
             "releaseTime": "2026-06-04T12:38:47+00:00",
-            "sha256": "5cc04d342fc72a89f4251a09e501dc5949ad493ff133ec99bf2477e60c03cd7e",
+            "sha256": "117af636971dd6c8994d49220864d6f3e704b71c1081a8c649bc5fe9907fd3cb",
             "type": "snapshot",
             "version": "26.2-pre-4"
         },
         {
             "releaseTime": "2026-06-02T11:48:29+00:00",
-            "sha256": "37e24828e61d76a71f5d853017869c4a81387aa1b598bdc1dbe25dc825a4c8dd",
+            "sha256": "53f77cc32ea50a531793e8cb582541c893f6159dea850e619a5bdb4d50ad231c",
             "type": "snapshot",
             "version": "26.2-pre-3"
         },
         {
             "releaseTime": "2026-05-28T12:45:31+00:00",
-            "sha256": "2ef4d0b6c8f5b9c2ce02e093fc879c56287d390ea6bcf6fd31022824ed0ca4a0",
+            "sha256": "3bf8bd94e212c712012e68c1566a9ca789761cb823e5997e3c25fc4b3e6f5026",
             "type": "snapshot",
             "version": "26.2-pre-2"
         },
         {
             "releaseTime": "2026-05-26T13:48:31+00:00",
-            "sha256": "d4e1cd21cfc3008fdb4aec3fa1d529bbc7a251a4b5106141a7f413fe8618990b",
+            "sha256": "f0dbbb181e3779a11ab269299772167a50890f46bd92e378bfb9fb1fec49cfae",
             "type": "snapshot",
             "version": "26.2-pre-1"
         },
         {
             "releaseTime": "2026-05-19T15:19:20+00:00",
-            "sha256": "9d9899a6faccda32f07fcc410735367a01fab7bdada1069c92adb248df2008b9",
+            "sha256": "dec0d9616b75b00be8b4f4626af5cd663b9b2a50e563da6ab606bd352c35a484",
             "type": "snapshot",
             "version": "26.2-snapshot-8"
         },
         {
             "releaseTime": "2026-05-12T12:24:28+00:00",
-            "sha256": "b3f30cbba7453400ccf3b63060efdd515cc093ead3e5f7a990ccef4aeda5f10a",
+            "sha256": "7a5124f2c1b930039b7b5490cb9fc0af954a8e108d897e95ff6a8cce71e94c2b",
             "type": "snapshot",
             "version": "26.2-snapshot-7"
         },
         {
             "releaseTime": "2026-05-05T12:50:56+00:00",
-            "sha256": "d40f6e32264584f1a2c61dd65ba92d51967c2d83371d0aab333d90a729a714fc",
+            "sha256": "76711a18deb9e0dcb4fda1a2ee868b79ea94d9375d2c7a4219dc0213556c6bdf",
             "type": "snapshot",
             "version": "26.2-snapshot-6"
         },
         {
             "releaseTime": "2026-04-28T12:41:41+00:00",
-            "sha256": "a1b252aa8add5cf8082ba36f6c0896032d0dddd2381dba6094b22aa8c46f74ac",
+            "sha256": "dfbd87acde1cbaac20834c0a9939b151bfc3cdcb4b2ab257b48d24fe541dfd81",
             "type": "snapshot",
             "version": "26.2-snapshot-5"
         },
         {
             "releaseTime": "2026-04-21T12:05:40+00:00",
-            "sha256": "1d5f1e0fac08dee8e5653943f3f0043fab7601812b8eb1d6f58d1d372c3873fb",
+            "sha256": "f50fbe9cbdb939863b13ba20d979f4a71062e71812ab7f599d24ce25c6f93382",
             "type": "snapshot",
             "version": "26.2-snapshot-4"
         },
         {
             "releaseTime": "2026-04-14T11:30:34+00:00",
-            "sha256": "cc5f8d986b9fba73b24d15d504a013e2e4c4527a4467afde5dc5de94281b7719",
+            "sha256": "b9ad82b0a87bae47749829ff90d68b065e351229b341d6ad159154e3084b0669",
             "type": "snapshot",
             "version": "26.2-snapshot-3"
         },
         {
             "releaseTime": "2026-04-09T12:26:35+00:00",
-            "sha256": "24edf2015555187a74abec75344eab302ad882451ce3df916d2450bfcc94e2c9",
+            "sha256": "0c6fc30c5dd245584c31cd81992e6f3fd8976c62622b203eebadc7cea203eb81",
             "type": "snapshot",
             "version": "26.2-snapshot-2"
         },
         {
             "releaseTime": "2026-04-09T10:12:23+00:00",
-            "sha256": "e560d7d848b403f483aa880b05b2e503b2ea852cac754b924895afb81f734416",
+            "sha256": "f8866471f9672611dabe4a2e6ac549a8dfe7f1e8700567cfd7e8ee9332485aa8",
             "type": "release",
             "version": "26.1.2"
         },
         {
             "releaseTime": "2026-04-08T12:47:45+00:00",
-            "sha256": "6c4c2772834dbdce7430d5f2730db10fff8ef11d94e5e2381da5dba7480f2dd5",
+            "sha256": "62e4bb56fb25be779697a9f01c765f6b6e417e68eb23d5d5a3e12742f4067233",
             "type": "snapshot",
             "version": "26.1.2-rc-1"
         },
         {
             "releaseTime": "2026-04-07T11:52:43+00:00",
-            "sha256": "033395d610783ca5df87a5b5ff55c667cfd5f18e27f225f1aa0c623f2166abfb",
+            "sha256": "67849c99e3f278e31217de18b76ef8d8b9fdc20669f83934e32950e1d5439949",
             "type": "snapshot",
             "version": "26.2-snapshot-1"
         },
         {
             "releaseTime": "2026-04-01T12:13:30+00:00",
-            "sha256": "4b80c207e2a67fb5b37d8e02093134529f5ff295fb0681fd47ac18c737b877d6",
+            "sha256": "6f0815b6c4064126ad53e0be679e3ae1bf075271239d2f6de116fe6f1bb5f0cb",
             "type": "snapshot",
             "version": "26w14a"
         },
         {
             "releaseTime": "2026-04-01T09:06:36+00:00",
-            "sha256": "d7b9c5afd21baf66e3df67e518fa255c8d0f6e1bee197667a2505100ed34ab1a",
+            "sha256": "55fba0dad8b57a7a03d3d157631b5f28a1f78c095b09fe1fd92f5de5d4d14a85",
             "type": "release",
             "version": "26.1.1"
         },
         {
             "releaseTime": "2026-03-31T10:07:21+00:00",
-            "sha256": "a9489161f2dec63ab2ed529b62aadb99726a3b1c0fe7d68d24a222a3bb151f89",
+            "sha256": "b172ebc24fd7e9cd57088b55e7698835843ea575ede95196e4792c180997a2ff",
             "type": "snapshot",
             "version": "26.1.1-rc-1"
         },
         {
             "releaseTime": "2026-03-24T12:11:04+00:00",
-            "sha256": "1c932440bdd02c3969b5204fae70f00738399bae2c31b33d3bf1b86bc0b4958e",
+            "sha256": "2c16f17f904052abb750ffb3e0bd0c841238659c8a51411baf99db4845b7cf91",
             "type": "release",
             "version": "26.1"
         },
         {
             "releaseTime": "2026-03-23T11:11:54+00:00",
-            "sha256": "2105b717679ece5c7cb898d941e4d90b7615915b06d9f67db4185a59ee5bd1ef",
+            "sha256": "2efd1f4a3aec6e6bf716f2b3736c19ea89e2a20dc864d29a5e00f1f3f939de68",
             "type": "snapshot",
             "version": "26.1-rc-3"
         },
         {
             "releaseTime": "2026-03-20T10:21:13+00:00",
-            "sha256": "680cf80ff3c7c957501a6a83e90f75784475c42c51b23eee30613921774651f9",
+            "sha256": "68e893639a38afce2d32e0d81fe1b22eb7da98bd26885be90734cde57e22183b",
             "type": "snapshot",
             "version": "26.1-rc-2"
         },
         {
             "releaseTime": "2026-03-19T14:48:47+00:00",
-            "sha256": "d27dfc6ad14f23bd5642a4d4685f615cb732990ab52a1c4617fce6ec3a243aaa",
+            "sha256": "028411a4562c55da9f517bf14949e7820364b604a9243349063335a563028ed4",
             "type": "snapshot",
             "version": "26.1-rc-1"
         },
         {
             "releaseTime": "2026-03-17T13:37:33+00:00",
-            "sha256": "2d4ccd0f5612ea4a7f1de13630798a981751e4882cc71b3a19e880f005a84bab",
+            "sha256": "179135e5c1f4cbd83c7cd2cd6a371145fa8fcc336d3f253fa3c78e27603417d0",
             "type": "snapshot",
             "version": "26.1-pre-3"
         },
         {
             "releaseTime": "2026-03-13T12:55:35+00:00",
-            "sha256": "9475f7872768eebd2e0345293b68c548146261530229562fbd176d59f2ed4323",
+            "sha256": "6634630eb741215ac3c75cbb84724b65a02520455c19459530e873e14d70e0d6",
             "type": "snapshot",
             "version": "26.1-pre-2"
         },
         {
             "releaseTime": "2026-03-10T13:00:38+00:00",
-            "sha256": "5ec775acc7969fb7ec072bdd2fba9e42f015a811ee2c5d8682e35dae8403df90",
+            "sha256": "469f3fcefa9b3c9b4ea268fc5828036c03c922700c5c04a6ff51a6e7d2e6d578",
             "type": "snapshot",
             "version": "26.1-pre-1"
         },
         {
             "releaseTime": "2026-03-03T13:01:51+00:00",
-            "sha256": "b1afbea2edf78bee7fc8f4bbe62fce9c059446f16f16487a9afc790deebca024",
+            "sha256": "1805ed5a8ca57c4f47ba63b6def94b2b37ccfeeb4690b837db228d0c10236457",
             "type": "snapshot",
             "version": "26.1-snapshot-11"
         },
         {
             "releaseTime": "2026-02-24T13:03:38+00:00",
-            "sha256": "f2c21af39486698e83c9ec402ddbdfb10bf8caa2b523e85dc72d2ec7a73a34d9",
+            "sha256": "7bf57e24a7c5e7af283f9f5f440946aeae25875604a2b03a2a99215e7b24eb7b",
             "type": "snapshot",
             "version": "26.1-snapshot-10"
         },
         {
             "releaseTime": "2026-02-18T10:13:30+00:00",
-            "sha256": "a1a5c81d33dcc93d9af9acc2bdc8fd7b86ccd50a5643f468a0cacb1398f6f51a",
+            "sha256": "17335c5920b3aaa851b363de239745571ebbb94bb7f3059726b31af7f53160e4",
             "type": "snapshot",
             "version": "26.1-snapshot-9"
         },
         {
             "releaseTime": "2026-02-17T12:42:24+00:00",
-            "sha256": "ebb0e97624651c182959ac5f592830f94907320686e605b2d4ea437ed279576a",
+            "sha256": "b9e3e5774156bd936601e96f5e0fa8dd6f3461c3d9d2d4d219513f0b24faacc8",
             "type": "snapshot",
             "version": "26.1-snapshot-8"
         },
         {
             "releaseTime": "2026-02-11T09:25:36+00:00",
-            "sha256": "887dd756c66baf12013cc65a32e28b26afb31b9df5ff75b203fb6c87ae8254ea",
+            "sha256": "1abb3b1cfa67db40ea530634ad49f1364449eb8516fa881197277e2ace0fd719",
             "type": "snapshot",
             "version": "26.1-snapshot-7"
         },
         {
             "releaseTime": "2026-02-03T12:46:52+00:00",
-            "sha256": "59fc75378b7e3f802b2c84ea710c21de7a089c4eefd1a830fd274ad3b77966ec",
+            "sha256": "09e2a0fb26799b9243f164805bc1e07d2281de120dfbb7497df7cd40ac9c89a3",
             "type": "snapshot",
             "version": "26.1-snapshot-6"
         },
         {
             "releaseTime": "2026-01-27T13:01:17+00:00",
-            "sha256": "fa5279e395e4aebe3cb5c3fa0407adf931beab3582f6e5cf300568833257c896",
+            "sha256": "3a02e24983e8f5773d3fddf1da9c52e37a9627294ce732db284d59a655072e41",
             "type": "snapshot",
             "version": "26.1-snapshot-5"
         },
         {
             "releaseTime": "2026-01-20T14:15:37+00:00",
-            "sha256": "2f1efa3d0b7f1eb34561950a94bcea2c0b08310c5393a255e3e45ca650e3db2b",
+            "sha256": "25fa2684f91d523de1bf884303873f3df03f9e8de0d9a5a1f8d824126ea253c1",
             "type": "snapshot",
             "version": "26.1-snapshot-4"
         },
         {
             "releaseTime": "2026-01-13T12:47:34+00:00",
-            "sha256": "373aa8f6b79e59338afaaf9b73e3af07f10e302cbaf66ba023cf8d02677e9cc8",
+            "sha256": "22fbb2edf3ddb0d829e0da5469a55b37873d58e5feaba6cb9a4dc60fe4d8745e",
             "type": "snapshot",
             "version": "26.1-snapshot-3"
         },
         {
             "releaseTime": "2026-01-07T12:38:03+00:00",
-            "sha256": "39252ed3a7d2210343e3d5ec0046548d72142db2a9ccf2504c5470f84946e84b",
+            "sha256": "d4ddbd7490e526f7c017ac40a941e0aeae371575549fdbc990f0917437cefb98",
             "type": "snapshot",
             "version": "26.1-snapshot-2"
         },
         {
             "releaseTime": "2025-12-16T12:42:29+00:00",
-            "sha256": "5020195e6254c686b7fe5cb89400fa6af441e954dcb451327b402b0e613f5c4e",
+            "sha256": "659e9ec04a3b98784fdcb7271a0e90991720d17eddef3c280ec972bf34479413",
             "type": "snapshot",
             "version": "26.1-snapshot-1"
         },
         {
             "releaseTime": "2025-12-09T12:23:30+00:00",
-            "sha256": "7c73a6d20e8f0856345b0a7f0fb8e98e1d5e0a14c31c655e50a95450d5b8a872",
+            "sha256": "007a6d5a49d8da24d79e3bfa0c234e4583068df636924f1f88c45f5cb2d1dab6",
             "type": "release",
             "version": "1.21.11"
         },
         {
             "releaseTime": "2025-12-08T13:17:37+00:00",
-            "sha256": "1009ea7f148abb8a86c4d3dc917ad47cf9bea3e0aa6928762bd140b90ca60c5e",
+            "sha256": "c10969d3b7b2d2d3510e4c47d778a449305c59451f4a89f488519acb41a0e6d3",
             "type": "snapshot",
             "version": "1.21.11-rc3"
         },
         {
             "releaseTime": "2025-12-05T11:14:20+00:00",
-            "sha256": "8e7926350abc7f6cb34a9d058aedfc4892f84e9c026ecaee2f0a7a9268c3ab43",
+            "sha256": "7790986534ed6ce38909c217df767e4b352927b5a7a6bc45454323dd82ee2f19",
             "type": "snapshot",
             "version": "1.21.11-rc2"
         },
         {
             "releaseTime": "2025-12-04T15:20:43+00:00",
-            "sha256": "2ee5898e0ec6665b3d8a71a658d8a88debddc24dc6833d1054febd4eb20edd95",
+            "sha256": "f99427a19f2143e8f5d22ffc052364ddff51f7d7f4d01f0d3b8a1a39b873f809",
             "type": "snapshot",
             "version": "1.21.11-rc1"
         },
         {
             "releaseTime": "2025-12-03T13:14:25+00:00",
-            "sha256": "ec1918620c76697e174c51c8cc3912378bf7c04bc6bba98b54e408e7e9da6909",
+            "sha256": "ad8520226dc48eaf06e40720e627eef4ba711e26c9c8f21b07b6bf72d500e34b",
             "type": "snapshot",
             "version": "1.21.11-pre5"
         },
         {
             "releaseTime": "2025-12-01T13:17:32+00:00",
-            "sha256": "fd47c44222d345e0a0a798fa51c0c2e4ce7c8bad3a9caa077417af7cf5108f62",
+            "sha256": "911b5eff6663b741ee778fb310ddeed6758b8afc472f6ce706bc663258f66681",
             "type": "snapshot",
             "version": "1.21.11-pre4"
         },
         {
             "releaseTime": "2025-11-25T13:56:50+00:00",
-            "sha256": "b4d1336c239be964d06660599e880de4eaedd322a0208072144f6df9277b2676",
+            "sha256": "7a1565a45cdc3b33ea360bba52de5ea368e1aeea9322be8a208151c169afea4c",
             "type": "snapshot",
             "version": "1.21.11-pre3"
         },
         {
             "releaseTime": "2025-11-21T11:44:15+00:00",
-            "sha256": "83dc61096fa074ce6928e1f7c2e073d71e27fdb1be5454b69863713132ebb466",
+            "sha256": "ae21adc69d26365f529c920da2c4a308b21bde4c5b947e59b11d25c214e4f9aa",
             "type": "snapshot",
             "version": "1.21.11-pre2"
         },
         {
             "releaseTime": "2025-11-19T08:06:45+00:00",
-            "sha256": "9b9cbbd675729c377ab7eb27a53cc690b9d41be457dbc74f8a333e1327ab3e79",
+            "sha256": "79465a5afacd2d8708e5041a8ab5eb3439fc3d26cb53ab8f7a0b9ebc17fb9cd5",
             "type": "snapshot",
             "version": "1.21.11-pre1"
         },
         {
             "releaseTime": "2025-11-11T13:05:00+00:00",
-            "sha256": "a173b5e2669576120622ca568fcab7397d702cacd3ad491c5c9e807b91656f42",
+            "sha256": "e34c5f99fd88f67f62482fe406407cae3ac1bc7038507f626dd71da2799f62fc",
             "type": "snapshot",
             "version": "25w46a"
         },
         {
             "releaseTime": "2025-11-04T13:51:04+00:00",
-            "sha256": "b7dd4e969d41ea42aa420db6025638c76ca65f5a191e12347d42f6510142f82a",
+            "sha256": "76dd996800fa93827463d31a950ce5c7d66592affd62c42d00413d1c70b91bd3",
             "type": "snapshot",
             "version": "25w45a"
         },
         {
             "releaseTime": "2025-10-28T14:02:28+00:00",
-            "sha256": "44cada5ec99f29eaa4945354f1329421a65032396e90507b5384a800cdf80a7b",
+            "sha256": "ed4345d7b37cd17590fcadbf32f2245ce3f7787c080179e943718a43110b493b",
             "type": "snapshot",
             "version": "25w44a"
         },
         {
             "releaseTime": "2025-10-21T11:38:51+00:00",
-            "sha256": "30eaf1d1620638e9eb8dab4ad14766dba27fd427d8a2f82d8e90afbcb5869841",
+            "sha256": "4568d0e5a88d54a8d4785e1e2717e0e7823fefd62e1d33760dc6bbf5d52a875b",
             "type": "snapshot",
             "version": "25w43a"
         },
         {
             "releaseTime": "2025-10-14T12:48:10+00:00",
-            "sha256": "d355a5e77666f023c705b13cff8083b08845f2de2ccf23bca267b019d23bd500",
+            "sha256": "4ec8207044d7d66236e7d48d8cb0f009595ab4917c916c78ddf8335e847d539f",
             "type": "snapshot",
             "version": "25w42a"
         },
         {
             "releaseTime": "2025-10-09T13:41:35+00:00",
-            "sha256": "06e918a477765b4e37f876dee1b85441461695f5881e57da7ee5a02ae897fce7",
+            "sha256": "31e97d245bc2b4af2eba51c40f491b9a39eafcb9a3130fcd07ee0c126e59c2a8",
             "type": "snapshot",
             "version": "25w41a"
         },
         {
             "releaseTime": "2025-10-07T09:17:23+00:00",
-            "sha256": "49d1fe5a594cc56d599f4c1d6efff5636f6710d8531cdab91f35163d88c743ba",
+            "sha256": "5a8ac67219ae206b87adead4d2a9354b0ed0d538f718516fbaf48df36bbcf819",
             "type": "release",
             "version": "1.21.10"
         },
         {
             "releaseTime": "2025-10-02T12:09:16+00:00",
-            "sha256": "6447c64589d03b5aa142e4a612aceac1cd1420ca2bbbd877e9a5893dd792d373",
+            "sha256": "e8855a37e8dbd881b9a9175514b987c4b70d88b854aedcac825884a9f230147c",
             "type": "snapshot",
             "version": "1.21.10-rc1"
         },
         {
             "releaseTime": "2025-09-30T11:58:43+00:00",
-            "sha256": "ed546f11f64140081708d1e761466f297653c42a033ffb776f8d8c90eac489b2",
+            "sha256": "cc0fcebc0df163a77679f2add2d195b0e1df775398a67c10b7bb9fabfe5ada68",
             "type": "release",
             "version": "1.21.9"
         },
         {
             "releaseTime": "2025-09-25T13:01:28+00:00",
-            "sha256": "77b93f3dadcef5b88807c9dd0d7b4e02a09527ec3f97901ac47e08188703e904",
+            "sha256": "d8fc9acb6bae09516755527ad235d00053a9448e7a61e59db0d99eb43db133d9",
             "type": "snapshot",
             "version": "1.21.9-rc1"
         },
         {
             "releaseTime": "2025-09-23T14:58:08+00:00",
-            "sha256": "42d48eedf5a457d2804779773296c219b99979fecc17d3cc74fb6816545d3792",
+            "sha256": "0d6fadad7061ef6fb462865df00ed6f361663513841f489ea2ed48ae34800097",
             "type": "snapshot",
             "version": "1.21.9-pre4"
         },
         {
             "releaseTime": "2025-09-22T12:57:35+00:00",
-            "sha256": "b35b0db3a250bf2fc2e8c116b0fc74601f77882e3704bd645b2e8ba0cffd9ac4",
+            "sha256": "8abbf8f51dfe9cc80d1a9f1f1621e82258138b419e893bb4fe3150b22df4dbb7",
             "type": "snapshot",
             "version": "1.21.9-pre3"
         },
         {
             "releaseTime": "2025-09-19T09:48:58+00:00",
-            "sha256": "e2e110848227da1ac53b09fab6679c809c21a23797ed60129b15898ea1e6ebf1",
+            "sha256": "cb1b31fc4a0be9a3e99a6c1f3705e3ec066185dbe69ba88e55d13c1cb144a9d5",
             "type": "snapshot",
             "version": "1.21.9-pre2"
         },
         {
             "releaseTime": "2025-09-16T12:10:12+00:00",
-            "sha256": "d790032c83eafb189a2a7b5d3b19905d67610ef1a2fd6d344bff1b335d3fd8a0",
+            "sha256": "6ef114b108843f7263b9802e1e8df7306bfd00632ff262690cc8a21b7bea41a9",
             "type": "snapshot",
             "version": "1.21.9-pre1"
         },
         {
             "releaseTime": "2025-09-09T13:24:21+00:00",
-            "sha256": "0f3f185b7c3ffbe61b96c181505eaeecfaa5efec57a8291caf74599d6f73274d",
+            "sha256": "df39e7c911f601522e5c527bdd9568312e976affad082e877b6c9dbc2c979f20",
             "type": "snapshot",
             "version": "25w37a"
         },
         {
             "releaseTime": "2025-09-02T15:47:32+00:00",
-            "sha256": "d3b40b833131243ce302116ffb793403565b9ae091e007047d350abbbc7348ad",
+            "sha256": "c349d79dcb5bc0070c8cb42cc72c2386f6a92cc0e2cd74bdbcddfbdd80cf0de1",
             "type": "snapshot",
             "version": "25w36b"
         },
         {
             "releaseTime": "2025-09-02T11:48:30+00:00",
-            "sha256": "eb9cc1d70b89c1e8700208820136797111abe1544608ebb00dfda0910ead80f8",
+            "sha256": "bb9b91e237872c7c9c23a60b880549aae4e65d56717789027cb8640f01298593",
             "type": "snapshot",
             "version": "25w36a"
         },
         {
             "releaseTime": "2025-08-26T11:51:22+00:00",
-            "sha256": "0437bb4c75f9c2a32993e824039b155f7f01e8ece3b87f1aec02ce0f8a6649c8",
+            "sha256": "288ad7249e4e92287b53663c053b0f12a574f4130555d8cb6d004a906bae1933",
             "type": "snapshot",
             "version": "25w35a"
         },
         {
             "releaseTime": "2025-08-19T15:02:29+00:00",
-            "sha256": "48feb7b92d4c6f031b29cc891a2c41d3629a5fae7391e83511f50b131578955d",
+            "sha256": "319a51f0199c66cec98edb07836465901ab76040391685442fc0f25a3eaa7157",
             "type": "snapshot",
             "version": "25w34b"
         },
         {
             "releaseTime": "2025-08-19T12:09:50+00:00",
-            "sha256": "b191135bb33cb2779b0c32252a56c9797233092d4955f962ef5f71484d288c44",
+            "sha256": "23cf57c479c2694ee074f2ceb48a4a5faf5dc52159bc12f4d8236dae0f47ee49",
             "type": "snapshot",
             "version": "25w34a"
         },
         {
             "releaseTime": "2025-08-12T11:45:24+00:00",
-            "sha256": "e496de4155afea6e7c93896c287efb0c1233bb179417827a66cfeb40adf4945b",
+            "sha256": "544d1c2fa449b1ee091a8725d3293894c03e3ab987a1d832298e2be02a973f01",
             "type": "snapshot",
             "version": "25w33a"
         },
         {
             "releaseTime": "2025-08-05T12:21:45+00:00",
-            "sha256": "26ae374a4438d09644e5a04aacc89e8bc98abc3ba04829ff9a76849ea53f9058",
+            "sha256": "9bd697d1750cb648ba1af7b255adae81147e71ae6eda98aa6b0c110b84845dd4",
             "type": "snapshot",
             "version": "25w32a"
         },
         {
             "releaseTime": "2025-07-29T11:29:33+00:00",
-            "sha256": "8689d635df903c5681eedc88cb94c06260b2f7cb779d9ae8bed3b693d1258159",
+            "sha256": "1931b0e9bc698167ef9432444509f07b6f469abbfe8232c931b224c6e60b0b38",
             "type": "snapshot",
             "version": "25w31a"
         },
         {
             "releaseTime": "2025-07-17T12:04:02+00:00",
-            "sha256": "b90512d6e812d1591ef7434204eeadca75101234ae40aff24415e6de11b49897",
+            "sha256": "51d378417c35f0a31e4ec701f53ee57f404db7108ea0ea4e8f7772b38abe0026",
             "type": "release",
             "version": "1.21.8"
         },
         {
             "releaseTime": "2025-07-15T13:42:50+00:00",
-            "sha256": "957d5e8f8ff401dec4dcb063aee9286b8932f1d43697564b2571cc298494cd62",
+            "sha256": "77f1cf5ade7b1000709b87e01f67781cc34262c9de4f7e51bb882b84de872002",
             "type": "snapshot",
             "version": "1.21.8-rc1"
         },
         {
             "releaseTime": "2025-06-30T09:32:16+00:00",
-            "sha256": "3d9038f7ae51709dc35a936e8fe1089c1cce70546f12a9a727b9c113b1ed0a87",
+            "sha256": "ccecfaee5ea19385c6337d00945f1a43f3c5936008b6b33af866e0ba11bfb80d",
             "type": "release",
             "version": "1.21.7"
         },
         {
             "releaseTime": "2025-06-26T13:59:20+00:00",
-            "sha256": "c79eb3c349f53e3ac777c8fda210fa76e3ea795aa9b9f235c427254b3544327a",
+            "sha256": "b64a96b2888105df2184c6f8fc11db98abeaf725152d401242477c5958821806",
             "type": "snapshot",
             "version": "1.21.7-rc2"
         },
         {
             "releaseTime": "2025-06-25T12:41:59+00:00",
-            "sha256": "38dd8ab8ab7b5c3cccfe3c758a290932fde3371aab3b1cbc087467a5c503f337",
+            "sha256": "501ac953b299cb8d6a292776ddbd9f9a5dfffc97354739d3b2b05364efb16520",
             "type": "snapshot",
             "version": "1.21.7-rc1"
         },
         {
             "releaseTime": "2025-06-17T11:10:28+00:00",
-            "sha256": "9f66fa2878d83044307cdd562f26922787ddfe6070bb2ee2f30d440f16883415",
+            "sha256": "38015ff9a38754f518f54bacd7a6c9b554f94aca91e5238e70beb970db4c7c8c",
             "type": "release",
             "version": "1.21.6"
         },
         {
             "releaseTime": "2025-06-12T12:04:37+00:00",
-            "sha256": "659ebf37707715e34f620110f5a5fdd3c5c1509f6bf0590f367ba1555f81846c",
+            "sha256": "5be657e7569ca9759c1d1e69f7c0d1d95914aeaf30c65ab5d326b225a9e7ebb7",
             "type": "snapshot",
             "version": "1.21.6-rc1"
         },
         {
             "releaseTime": "2025-06-10T12:22:36+00:00",
-            "sha256": "4becd5f59b54890a59a1a152f780611c2e8427d4f4ab41e518a0e68c62e18376",
+            "sha256": "0096b0bcfbd8addb32342c5997892439b1fed8ced9ecf9e57b8e7dcc5ba35286",
             "type": "snapshot",
             "version": "1.21.6-pre4"
         },
         {
             "releaseTime": "2025-06-04T13:33:25+00:00",
-            "sha256": "40f29405086688f23231df0ae51521f48ca8fa6300eaa0347966f46f4bada985",
+            "sha256": "fa72713317f53c7cf4e80f566c62f719d96a853ff8c6d62ae8712dd8dcddebd7",
             "type": "snapshot",
             "version": "1.21.6-pre3"
         },
         {
             "releaseTime": "2025-06-02T13:40:47+00:00",
-            "sha256": "1401a4772c3d5263645a503bcb4e5ef5aea1b49d8b2d76ae0b03e2e98fc6725d",
+            "sha256": "8c8f7688f2386fc8ece9873435db89c83ca262233e5a2ad748c7cff2498fefb8",
             "type": "snapshot",
             "version": "1.21.6-pre2"
         },
         {
             "releaseTime": "2025-05-28T09:34:04+00:00",
-            "sha256": "5705b5f0b6858cca5dd6e88d0fcbfa9e759aba72ca2419105c8dcbba7913750f",
+            "sha256": "6b1d436ffc21383a0a5e85357e088298b141a225e5a0217ff6f46f62ee705f89",
             "type": "snapshot",
             "version": "1.21.6-pre1"
         },
         {
             "releaseTime": "2025-05-20T12:09:09+00:00",
-            "sha256": "9204d516195becc13f52f61ee870084ba124e727210252b082ce256e5bdfeb14",
+            "sha256": "68b5cd28e48f718693fdf2d1ab03ad6101df83ee0b3d1a67effd9b0433b74f58",
             "type": "snapshot",
             "version": "25w21a"
         },
         {
             "releaseTime": "2025-05-13T11:46:28+00:00",
-            "sha256": "2862a574e81c63c99bfe96ec2b4b27b178fa988ad7399d3db52b0aa35c155f84",
+            "sha256": "63762e762f4aa6b2444da09ad35ac8c696067b19d5d8ccfe670a877e0d8333ee",
             "type": "snapshot",
             "version": "25w20a"
         },
         {
             "releaseTime": "2025-05-06T12:57:57+00:00",
-            "sha256": "523ba55492a4bfeba5485d09e8f40ef58b049e5747b447d752113ce1c7b14faa",
+            "sha256": "2b2873143be966f9a72c0ebd1d9911942e6276d4ad1e1f8b36a441b89353ce95",
             "type": "snapshot",
             "version": "25w19a"
         },
         {
             "releaseTime": "2025-04-29T12:21:01+00:00",
-            "sha256": "2df35db9795cc4ac78cd9ccccfa3ea9ae1d80038c36c417dc57fb11eaa0c935a",
+            "sha256": "36d7abe9d795654272bce38fc5747df3990f5f3ca0b32c17287acea4d003c0cf",
             "type": "snapshot",
             "version": "25w18a"
         },
         {
             "releaseTime": "2025-04-22T12:51:30+00:00",
-            "sha256": "20a147ac3d2415262ee67e2732302b7bb7ed285aee85dbdc291bdf9029428920",
+            "sha256": "aa34fbf6beb43d001692191210078c31177fcaa205b0e3df16e6a7795d51e1b2",
             "type": "snapshot",
             "version": "25w17a"
         },
         {
             "releaseTime": "2025-04-15T12:01:58+00:00",
-            "sha256": "ebff89d1c60e5b719dbec51403c0a05b3d122bb540eedaaf2c8adf985f06a1ab",
+            "sha256": "2c52e987f5165332387be9b2692065e3d1ddd2b9caeb0b91f14fda266d97572a",
             "type": "snapshot",
             "version": "25w16a"
         },
         {
             "releaseTime": "2025-04-08T12:16:59+00:00",
-            "sha256": "d255e67170615ed64fa19f439951def7c4c4a0d5157ff3d2438b55bd6d44c98a",
+            "sha256": "01d5fc93d660057b30f070261f06203917201d6d825f58f9f5173baab5a71204",
             "type": "snapshot",
             "version": "25w15a"
         },
         {
             "releaseTime": "2025-04-01T15:50:09+00:00",
-            "sha256": "6b78b5e9060763cf974c43ffd65326c0e975994325c77839a475d699f59b5377",
+            "sha256": "784753be0fb7b8e2893085d311c28c34316b233df5cb29ec2f4841c00671b385",
             "type": "snapshot",
             "version": "25w14craftmine"
         },
         {
             "releaseTime": "2025-03-25T12:14:58+00:00",
-            "sha256": "8868856f6541b08b4e07094b021345724db6583ed8114145c5129f93258f7967",
+            "sha256": "78e8add63e57e0973f1f1adfdcbadc3089570a8d9579847258a0531120fe706b",
             "type": "release",
             "version": "1.21.5"
         },
         {
             "releaseTime": "2025-03-24T13:07:03+00:00",
-            "sha256": "b1c7ac27c482fcfb3b26ee650760a755a6b3f4197c0853cb5451ecb6b0f37964",
+            "sha256": "7ab9e62281fad95406d02fc95eda4bce9783e0d8377cf23616c4d2aaad6b1e83",
             "type": "snapshot",
             "version": "1.21.5-rc2"
         },
         {
             "releaseTime": "2025-03-20T13:45:48+00:00",
-            "sha256": "28be063441306f3a22faeea6d71febe82c4f28f6329a17dea4b3e2386afc80dc",
+            "sha256": "9635f850e25b7b933a302f5fc00c1ce360ee75d0278a2686cf1ac3c93b26157f",
             "type": "snapshot",
             "version": "1.21.5-rc1"
         },
         {
             "releaseTime": "2025-03-18T13:58:30+00:00",
-            "sha256": "d18451b4d62b86cc68b8565349f09c789b26f4eca3a65ec6868b5e280f794bd4",
+            "sha256": "d237933c4194200f6921d9336ddfc222d73430215392fa0fcd0ea87977ace966",
             "type": "snapshot",
             "version": "1.21.5-pre3"
         },
         {
             "releaseTime": "2025-03-12T12:36:02+00:00",
-            "sha256": "61067ac2873c71996a55c4d02e4ed3584eb6ee865602672f6e66c475203cfdd9",
+            "sha256": "379d3f7c729e330ba096115824957f3bd5b0c08189c86b15e662afcadba812a3",
             "type": "snapshot",
             "version": "1.21.5-pre2"
         },
         {
             "releaseTime": "2025-03-11T12:49:44+00:00",
-            "sha256": "7c3e2488f659cb5649d781fd8d22d53fe21da4e34edf236b451ab0d8a575740f",
+            "sha256": "6747df8d29f31127bdd201af22828900cd9b46b7243a734993dc83f2ed546075",
             "type": "snapshot",
             "version": "1.21.5-pre1"
         },
         {
             "releaseTime": "2025-03-05T13:11:13+00:00",
-            "sha256": "a9402cbc4e8379f9a41097d74c0cacbd2507f7028e4ce86efb7fdcee2698e5c7",
+            "sha256": "327454ae8a6861757ccd068c1f4c98acb5c241981cdbb03370833f6de012c6d0",
             "type": "snapshot",
             "version": "25w10a"
         },
         {
             "releaseTime": "2025-02-27T11:07:08+00:00",
-            "sha256": "b51504017dd5db176abf9903b60466c4bde17dff02729600837f880c4ff48e0d",
+            "sha256": "078a0dd166cae3df7358ae60e93f52a6ee21fac328b38bdd1620a9e62e4d54d7",
             "type": "snapshot",
             "version": "25w09b"
         },
         {
             "releaseTime": "2025-02-26T15:16:02+00:00",
-            "sha256": "6ec3156a755138ce1438fd50f856da1d6997bf6d21e6eec716d2b1e7c30110e0",
+            "sha256": "78f280b3c3df97d7fc747e3e061554eacda797a23666384ef289c6d0695bd394",
             "type": "snapshot",
             "version": "25w09a"
         },
         {
             "releaseTime": "2025-02-19T13:41:43+00:00",
-            "sha256": "4e67a85a87de71d60390d8b8299a3f7773591fb8247346c2d2d06fc3f6183161",
+            "sha256": "38ea96e29c202ab4812d91ef20f0a8067054509fb0ca405b543e1021d6569ff9",
             "type": "snapshot",
             "version": "25w08a"
         },
         {
             "releaseTime": "2025-02-13T12:55:37+00:00",
-            "sha256": "9d3c0f626b7634f463ae0a8ad7881d92d6e00f72869c15a80d3eeb29b2575cdc",
+            "sha256": "ea65a0f6c72501991de8c262284d898947804617ca82dc592390284195b6f75f",
             "type": "snapshot",
             "version": "25w07a"
         },
         {
             "releaseTime": "2025-02-05T12:41:17+00:00",
-            "sha256": "125d4be38e12a7b4eb951050afc21309be4d083bcdf069e3fa22cb638e44fe36",
+            "sha256": "614b979f55649d6922db9933b4ed5f6c48551747ae986d3e156022c94f11213f",
             "type": "snapshot",
             "version": "25w06a"
         },
         {
             "releaseTime": "2025-01-29T14:03:54+00:00",
-            "sha256": "1828dada8fa2cf6f58986f28d3d5be59fbf37cb8fbc2bb3f7b9449fe3e840d8e",
+            "sha256": "bef08a618c6593ebc46201d004fd1a399aaa295a3d773b68f3bdb7af06d9db6b",
             "type": "snapshot",
             "version": "25w05a"
         },
         {
             "releaseTime": "2025-01-22T13:14:44+00:00",
-            "sha256": "9db624dcf1ee11021e49b2e8d52473d9edfc6d1d015c1619ac3aed58b08bfe33",
+            "sha256": "dd77d1e7bc07b9324e940bff1aa7e03396485ff799e481166cef33421bf3fd66",
             "type": "snapshot",
             "version": "25w04a"
         },
         {
             "releaseTime": "2025-01-15T14:28:04+00:00",
-            "sha256": "6213ab074ced3fa9cc6fd50ca30848c12da1e223d20e49f538c616b2c1ef837a",
+            "sha256": "211e4d5ebd71179027c8701bee179a19927ccdbe3e43382b425bc4dad91d3ec3",
             "type": "snapshot",
             "version": "25w03a"
         },
         {
             "releaseTime": "2025-01-08T13:42:18+00:00",
-            "sha256": "75cb29c1b8c3926251baa2ef11b3436a87e4a6daf24627ce49f5c035a1253a1d",
+            "sha256": "ea6c14e4ffc9ef4a7ef31189b1c2c1c0412ae1e8a8cf296a8be4ba2ec291ae1c",
             "type": "snapshot",
             "version": "25w02a"
         },
         {
             "releaseTime": "2024-12-03T10:12:57+00:00",
-            "sha256": "e41691f456f73dbffd57d020dffd87daf2b9eb7db1604b9b7dd8c48e366708a9",
+            "sha256": "261b50c8d010f5ed38e33993cbdbb79c8f43032d15fe8cfb63c8bc9351bc6227",
             "type": "release",
             "version": "1.21.4"
         },
         {
             "releaseTime": "2024-11-29T17:02:53+00:00",
-            "sha256": "0cf5fa79bdb4acb34e1b539bf44dda44aaa68aff5bb3f90798bb5069267beec6",
+            "sha256": "f4393bb66005fcabe25fe790d0df54fae2d05d7e5db38dab10f540de86b96937",
             "type": "snapshot",
             "version": "1.21.4-rc3"
         },
         {
             "releaseTime": "2024-11-29T10:33:13+00:00",
-            "sha256": "aaaac3dc95691c138a6ca71af44a557b9b56cbd6a161cef239212b04c0415446",
+            "sha256": "33d6650f3b6e6c16c70284bb2e2b6a5d800f5b325d9c1d4ce71a4d9a51548a32",
             "type": "snapshot",
             "version": "1.21.4-rc2"
         },
         {
             "releaseTime": "2024-11-28T10:19:01+00:00",
-            "sha256": "ed1ed6fe26fce08753ed7eaad3e88693b9ccdc2977bbb31a5c940ebec92d5904",
+            "sha256": "6a933ee94b8c145e3ff005259804558a4465780c4c18b6e2a68f7b11a1a37ca1",
             "type": "snapshot",
             "version": "1.21.4-rc1"
         },
         {
             "releaseTime": "2024-11-26T15:07:29+00:00",
-            "sha256": "308ac58666cc3bfd69449e835b0a39058473cfb179f3624394382a20a19c53f6",
+            "sha256": "4c2b821ea7570f601023775e10b958ec3c3d89e4ff0c5254aac42c7b388ce937",
             "type": "snapshot",
             "version": "1.21.4-pre3"
         },
         {
             "releaseTime": "2024-11-25T13:18:35+00:00",
-            "sha256": "582f8e08e52db661ad5384d19b7edbf02ef5163af6c06d5c95726dcc1548a06c",
+            "sha256": "fa8e85b03d8c0b678e4688a703a720eb9df842cfcc760dd706756a5663b7f57f",
             "type": "snapshot",
             "version": "1.21.4-pre2"
         },
         {
             "releaseTime": "2024-11-20T13:45:00+00:00",
-            "sha256": "2f5c0c71353199c72f3bf8904e33e27f3994364ad6000a697c24bc277b28f290",
+            "sha256": "4ab890e3ba202372bba341977150286f93ee303385da62a71aeab6b35f128fd9",
             "type": "snapshot",
             "version": "1.21.4-pre1"
         },
         {
             "releaseTime": "2024-11-13T13:12:38+00:00",
-            "sha256": "abe16a6784e11edca4a1f232555d6dd7eaddfe71629b143ac9debb0b35b90b65",
+            "sha256": "7221a297217b5ea846c35b96e2bab2a9f7bc9077d63481e82abb700637bec26c",
             "type": "snapshot",
             "version": "24w46a"
         },
         {
             "releaseTime": "2024-11-06T13:31:58+00:00",
-            "sha256": "4085bf0b755cbf455d19f4a1f7177b1a427e4abe2962d6feabaabc66725c8823",
+            "sha256": "bdd9512a57842cb3fa7b7211344673d3dcf11dabecdc8fbc38628d11666bbb30",
             "type": "snapshot",
             "version": "24w45a"
         },
         {
             "releaseTime": "2024-10-30T12:53:55+00:00",
-            "sha256": "51176d09d706a39e41f5d540f75fcb30cc837652ab4c721112429a967eb6a105",
+            "sha256": "a7197ee13a2bd68a2d8411104a58fa2fb8e39fcb244f3980dce20d0291c703fc",
             "type": "snapshot",
             "version": "24w44a"
         },
         {
             "releaseTime": "2024-10-23T12:28:15+00:00",
-            "sha256": "1cf97774619ccb76bc53ff62ad4e3a97e44715a4a2c75b797241303eb2449eb6",
+            "sha256": "37fb1b522b446d2bb386162131e5bb811ed37a12e073d0b2cd09a9b95be45cc5",
             "type": "release",
             "version": "1.21.3"
         },
         {
             "releaseTime": "2024-10-22T09:58:55+00:00",
-            "sha256": "84789cf1ac5aa045f698ddf83bf16c1dd83417f55843925d6e810f7ccfa5f639",
+            "sha256": "d9b8246953c1d7be7b620cb2987324516cfbac84a89b2a80b893c1a94caf3ec3",
             "type": "release",
             "version": "1.21.2"
         },
         {
             "releaseTime": "2024-10-21T15:53:05+00:00",
-            "sha256": "dd7d5c09d1b79cbf369b418483dd395ebe9fa37cfe82b25a2a5c8cee5e3b084f",
+            "sha256": "62f2548fffb24fe199481da2828281b303f5bb0169c038de3d07f4712572b09a",
             "type": "snapshot",
             "version": "1.21.2-rc2"
         },
         {
             "releaseTime": "2024-10-17T12:43:18+00:00",
-            "sha256": "32673b3d86b4e7e2de460331453b8978a12d11c4b43b0a78f18c7cd4e078d41b",
+            "sha256": "8417d25f38d8552f5e65b7fc56976f3e4f0d8074b2374727348df9656003a558",
             "type": "snapshot",
             "version": "1.21.2-rc1"
         },
         {
             "releaseTime": "2024-10-16T13:30:35+00:00",
-            "sha256": "30bf0dd1e822ac6ce57f3b549fea450fab782699d0389ee6a699790267e0d83a",
+            "sha256": "5ec7d0dd209d078d70e934a38692b10223b5e53c517f139df2865695bb26154a",
             "type": "snapshot",
             "version": "1.21.2-pre5"
         },
         {
             "releaseTime": "2024-10-15T11:59:11+00:00",
-            "sha256": "e6af827d4c91ae44c65cb601a720a25652df06e351dfc21730dc6ef4540822e3",
+            "sha256": "2235bd231c2bc682d64c4df7c95fd9f8591ab312f46fff27d7238a37105675cb",
             "type": "snapshot",
             "version": "1.21.2-pre4"
         },
         {
             "releaseTime": "2024-10-11T12:32:27+00:00",
-            "sha256": "1a8fc512b1c5d828c6f63b0af4e74c06c7d31fbf9894232e3ac2e4faf5fea5cd",
+            "sha256": "61e129fe7617ba5e74d94cbb15e3a8330ec1447875bee7bfce32548db56d38a1",
             "type": "snapshot",
             "version": "1.21.2-pre3"
         },
         {
             "releaseTime": "2024-10-10T12:59:14+00:00",
-            "sha256": "2a60c7abf50eef1d6f33ccb175c6c95b48ebb8edcde5626a585cea10755807ae",
+            "sha256": "a06a0362e3d89d2e1ad280eb1919dd86492c37eb71e7d50b264da950d4b90c63",
             "type": "snapshot",
             "version": "1.21.2-pre2"
         },
         {
             "releaseTime": "2024-10-08T13:22:12+00:00",
-            "sha256": "0a7b390888363806edd36df0e6414393c0fad0851ed546779210947cfa25429b",
+            "sha256": "041afab8c7eda3f519863e303570d0d745834738900bae9142904b8b7dd07105",
             "type": "snapshot",
             "version": "1.21.2-pre1"
         },
         {
             "releaseTime": "2024-10-02T13:15:42+00:00",
-            "sha256": "a45ad8a912bfb0a4d4fe651884b31bf30bac880f337f474f6999f57ee48605ef",
+            "sha256": "e95de9950e889ac847e3b2d2a382c037d77d005f7da3ad4e5bc87a49428a07f7",
             "type": "snapshot",
             "version": "24w40a"
         },
         {
             "releaseTime": "2024-09-25T13:08:41+00:00",
-            "sha256": "7d7fd38d40b8a44883fb7ba95acc60a7e14333d124d7b246c9d5e259e75d287f",
+            "sha256": "5e90f70e1117e57bad4d0162dc8efbcc30cdbd5c10b140d1fc7d6d9d0d99e885",
             "type": "snapshot",
             "version": "24w39a"
         },
         {
             "releaseTime": "2024-09-18T12:32:07+00:00",
-            "sha256": "493cda37e5852f5fa2a1102ae48d0d1162a1ced6a82de8c03c0269bfbfda5714",
+            "sha256": "91ae1f11b891de23f954deb332b44567e9a9ba3031e2ea94a01f52c3679a37ae",
             "type": "snapshot",
             "version": "24w38a"
         },
         {
             "releaseTime": "2024-09-11T13:01:31+00:00",
-            "sha256": "de6e16c7c86e55f42ad97028087d7e438e74153eebad087addaabdb0e44428f4",
+            "sha256": "2226d760f39910550b3e35d0ea4f3b0a8a63a8c0e739d82fc2bd43b1973b73cd",
             "type": "snapshot",
             "version": "24w37a"
         },
         {
             "releaseTime": "2024-09-04T12:44:12+00:00",
-            "sha256": "c27d72d178ee98a9045cdd89fb1117add45dc5e1f6f787310e5f4f36f1cd3c78",
+            "sha256": "ffdbc2dda659837fff26546b5f2c7e5b9b5fade20438409139091bb87fb1b593",
             "type": "snapshot",
             "version": "24w36a"
         },
         {
             "releaseTime": "2024-08-28T12:25:10+00:00",
-            "sha256": "1448d897ee0eeb0e0fbd3a29b2ea52e2414814c8eea69f8acdf85645bf0e71e7",
+            "sha256": "286c7a190aad81de9ea3972465c449580fa8b27f2ae3bff7bcda11b5debec24d",
             "type": "snapshot",
             "version": "24w35a"
         },
         {
             "releaseTime": "2024-08-21T14:14:13+00:00",
-            "sha256": "5ec27cff22b8921429658e2c450b6e0f45a9dd4b24f36248756e06275510d699",
+            "sha256": "dc6ba34ed8ec603f40ad8253678288716b7dd171595c618f7814d5d853ed078e",
             "type": "snapshot",
             "version": "24w34a"
         },
         {
             "releaseTime": "2024-08-15T12:39:34+00:00",
-            "sha256": "d4911c022abfd4446348db44ea7374d249cea6f897e7ae6dbdcce2955bb94234",
+            "sha256": "b51951aabdaa0731c1c04abaf21907d30118b804d7d56b95d9c570e5c8461f46",
             "type": "snapshot",
             "version": "24w33a"
         },
         {
             "releaseTime": "2024-08-08T12:24:45+00:00",
-            "sha256": "e2601f153bed065910a6da7157bc64ba69b8d7a59c16c33830b0252115b404dd",
+            "sha256": "60654e4197fea448677ff6a2b7bcb31263663242ad54e40b55f8bb87ca58a471",
             "type": "release",
             "version": "1.21.1"
         },
         {
             "releaseTime": "2024-08-07T14:29:18+00:00",
-            "sha256": "24d2fb13249c436dab6b00a7909e654adf0c39c870cb42b6105f50a62a1cd07f",
+            "sha256": "c713c242b25e8f895bb47c01299c4894d7917c1cee353fee99035cfb40d46ed0",
             "type": "snapshot",
             "version": "1.21.1-rc1"
         },
         {
             "releaseTime": "2024-06-13T08:24:03+00:00",
-            "sha256": "f4f46863b522dd0109112c28e84dae29b15ea722e9300a3041fe9ecb955b79c7",
+            "sha256": "43d09cf6a3dade46f725b3c78e99c52b5e85ac364e14d5d8d3be92bd00863aec",
             "type": "release",
             "version": "1.21"
         },
         {
             "releaseTime": "2024-06-10T12:24:08+00:00",
-            "sha256": "835bd6a15499d8a9a7e491539bbf5625e832f73715b98ad312d26d1ecdcf0c0d",
+            "sha256": "fcadcd2232f28df32bd8df317c635fa21a5fb44bf7b937bba02d010330111aca",
             "type": "snapshot",
             "version": "1.21-rc1"
         },
         {
             "releaseTime": "2024-06-07T12:00:15+00:00",
-            "sha256": "77af8607735b8bfe1293fa5c30a2d3f3b6a712b870c462a1f1448d3b34220969",
+            "sha256": "8f55737bb3107f3553470aa93084d70eb8dcc8cb2aeb1e01b101602da40bb63b",
             "type": "snapshot",
             "version": "1.21-pre4"
         },
         {
             "releaseTime": "2024-06-05T08:51:44+00:00",
-            "sha256": "3c528957e972bcfff3bba1b421466b9d9bafa381651f301b461411b1503c0f37",
+            "sha256": "a120841c2c22325a885749b350cd1f3f090b9338fff167b78fc77e23234d704d",
             "type": "snapshot",
             "version": "1.21-pre3"
         },
         {
             "releaseTime": "2024-05-31T12:44:56+00:00",
-            "sha256": "bc5b03ebc42379be1d8e06b5c0675e51fdcc2bd6e7b07ff6870465136a6e5613",
+            "sha256": "38d84ce0ca805d9b23f8d7674169eee2b6707009c91622870518b4f61a8f9de4",
             "type": "snapshot",
             "version": "1.21-pre2"
         },
         {
             "releaseTime": "2024-05-29T12:04:43+00:00",
-            "sha256": "98ed8dfaeebf7a756880bd37e3ccd1933ff5125ac0ff42a622234278de27b6f7",
+            "sha256": "17d918d0464fb3578b7e5f0d731cbaa658f8ea0986973bedf45db360c184eba0",
             "type": "snapshot",
             "version": "1.21-pre1"
         },
         {
             "releaseTime": "2024-05-22T16:25:41+00:00",
-            "sha256": "0e06b674751f584f696f2735ced9beb0d690486409322a5da2654578940de15f",
+            "sha256": "bd68d7d70e0194410c42129c8035d48f7a917f1401dd795d908e017024a02b44",
             "type": "snapshot",
             "version": "24w21b"
         },
         {
             "releaseTime": "2024-05-22T14:18:26+00:00",
-            "sha256": "cf0a669ad53ca45fb4d10b7457f61306de65e29e191656daeb1119a3a5dfaa23",
+            "sha256": "e988fa42a9aea3215c890606d8f4c52a5641336c2abc54fa98fe5950be73782d",
             "type": "snapshot",
             "version": "24w21a"
         },
         {
             "releaseTime": "2024-05-15T12:00:35+00:00",
-            "sha256": "641dc1a41fd372314f1b5186c31900ccfeebb673d507b3debdccd6bdce215c31",
+            "sha256": "a29064b365be7f1820ab9e3215a563005b750eb9f5ea848508a39739420403e6",
             "type": "snapshot",
             "version": "24w20a"
         },
         {
             "releaseTime": "2024-05-10T14:32:42+00:00",
-            "sha256": "4f67348585c3c9f74d568d638e0d57e76b778d1fa613e84a7972625d091b3e6f",
+            "sha256": "ae4a7a18c3a177e3ee7b3af2920dc1f6b80cd7fa9881b5993431d81b234d3ceb",
             "type": "snapshot",
             "version": "24w19b"
         },
         {
             "releaseTime": "2024-05-10T12:15:31+00:00",
-            "sha256": "4a66888db0b5a7a5f51de32f8f499a73b1990d60a41700d6a46007dc090de318",
+            "sha256": "66b5485f37300ecccbe94875c66aa442bfd7690a586676e8194ee837e3e0dd9b",
             "type": "snapshot",
             "version": "24w19a"
         },
         {
             "releaseTime": "2024-05-03T12:08:27+00:00",
-            "sha256": "4887cd13834bfc0e11035f92b80218fdbfb73d69473c23467e6fe19cc878232a",
+            "sha256": "6b5a38ffe7de6dd7d58715667db30940c24f8912d2cfdc577bb18bb724038827",
             "type": "snapshot",
             "version": "24w18a"
         },
         {
             "releaseTime": "2024-04-29T12:40:45+00:00",
-            "sha256": "0f7f5e111dc48bc3ed3ac54769f953d155cebfe2d1e0dcf7157a04ac25c11584",
+            "sha256": "7bed32ba6e4e2e9ae79295bc02f2a27022a444119786934b0bb637c73771dee8",
             "type": "release",
             "version": "1.20.6"
         },
         {
             "releaseTime": "2024-04-26T10:12:17+00:00",
-            "sha256": "2ed694dafface4c82da1f15de5f6c5f136fb5b5c47a74c345766edbf5ac258e6",
+            "sha256": "7110684b922a94782f2a87fe2259c4cb1d356b9370ff5fc8c72f158b126db4c4",
             "type": "snapshot",
             "version": "1.20.6-rc1"
         },
         {
             "releaseTime": "2024-04-23T11:54:12+00:00",
-            "sha256": "29d33a4098a1de898d22a8ed59326a9b51b2d8fa1bc2aa11cec064b3026b1081",
+            "sha256": "8cc61813d8c37cd6cc89985a40fb7c1d533989b8b75262c2b31a86bcf37f9af9",
             "type": "release",
             "version": "1.20.5"
         },
         {
             "releaseTime": "2024-04-22T13:42:34+00:00",
-            "sha256": "334ce776cd5d3a9c36c29dfd171ce68493d652ee52f83e2ae3bf664cb8f19611",
+            "sha256": "7d082d77bdbe90e4a09bd14afca18a58438e13357c78a4b33bf6764dd0dbd1d6",
             "type": "snapshot",
             "version": "1.20.5-rc3"
         },
         {
             "releaseTime": "2024-04-19T13:13:15+00:00",
-            "sha256": "8d8c61bbe65cad968da1b1dd1dec176c729aadfdbc618a6aa84c1c46a27c20e7",
+            "sha256": "a543d26280762949d1d21241f78eb200168781d42189185ea3d5b42e5b640292",
             "type": "snapshot",
             "version": "1.20.5-rc2"
         },
         {
             "releaseTime": "2024-04-18T11:45:40+00:00",
-            "sha256": "21904ed2df54dc16a81ace90c68e8b8f6bafef0511c3f1dbcd51821313449316",
+            "sha256": "275356f5cadcdc2dc88b49ac1976f5e1b7b3295365160aa86db8fb6a4d70820c",
             "type": "snapshot",
             "version": "1.20.5-rc1"
         },
         {
             "releaseTime": "2024-04-17T11:56:02+00:00",
-            "sha256": "c0c6d5691b5298ee2a5df13d25f4e035eec4abc9a4d8cf9857df345a4a54a512",
+            "sha256": "2a7d30ad0b012f54e605aee182d40f9f775ab8759a576f845c65dce6c93771d1",
             "type": "snapshot",
             "version": "1.20.5-pre4"
         },
         {
             "releaseTime": "2024-04-16T11:57:30+00:00",
-            "sha256": "cbe608653b4d716dba44151848a3224732076d2363ffd1a425ea02e9a5832869",
+            "sha256": "79886b8a8f46a8134a0e889c6f41f4627a4b602c0ced687419b97beaf04204b5",
             "type": "snapshot",
             "version": "1.20.5-pre3"
         },
         {
             "releaseTime": "2024-04-15T12:36:05+00:00",
-            "sha256": "28fddb8acf4f8790a09b4687cb03ee70c88c8693b07fec7e9a33405ad387d4f5",
+            "sha256": "aacdf68c6ad68e61e3feb73e96382b101e3dfda2123c13e8fdcde57626678fd9",
             "type": "snapshot",
             "version": "1.20.5-pre2"
         },
         {
             "releaseTime": "2024-04-10T12:44:25+00:00",
-            "sha256": "433b3c92ed9a46c4ea2d08b6f12147187bed9b31ee2a554fd8db13fc885900e7",
+            "sha256": "541f2a4216833c28ce1b2d5d4760ea58a855a639d65e96924d87f2df9bad9982",
             "type": "snapshot",
             "version": "1.20.5-pre1"
         },
         {
             "releaseTime": "2024-04-03T11:49:39+00:00",
-            "sha256": "924e8bfea05ca42e82afb5a63514acc0d4fa3da26cb8e3e8b9889f046c8325cc",
+            "sha256": "05ba147f4a49b0dd6e283f7e64a37d5a79d7db2f8c73985e57f8a19c3096af6a",
             "type": "snapshot",
             "version": "24w14a"
         },
         {
             "releaseTime": "2024-04-01T11:07:19+00:00",
-            "sha256": "bd28a4cd21e8dd435e994a4f76de0096dc1365b61504b5b8f5622d78e0b0bd34",
+            "sha256": "a36b3d09647aa08f17e45ce79dc82e102b95016964605379e160d03fb68cfb48",
             "type": "snapshot",
             "version": "24w14potato"
         },
         {
             "releaseTime": "2024-03-27T14:30:20+00:00",
-            "sha256": "725761dd70f336aea3a3d62d1697aac02ec5d5cdca82034eb4336b56dc951d5c",
+            "sha256": "2482aebdab6ca130c2ebf2ed66966f083395f0541c807d264d63d0bc254c677a",
             "type": "snapshot",
             "version": "24w13a"
         },
         {
             "releaseTime": "2024-03-20T14:38:37+00:00",
-            "sha256": "5eeb93bbfbe670b83d000a7e82f181e261a8a041a58af2ab126be5eabd2c419d",
+            "sha256": "be399e78cff7d0acd9908e0e676f5da89af9cac82145fa94f40c243f90a32126",
             "type": "snapshot",
             "version": "24w12a"
         },
         {
             "releaseTime": "2024-03-14T14:21:33+00:00",
-            "sha256": "524d6638311330914416ce5a99036f35c1373ea94f72a6e131db1d26ce0c0db0",
+            "sha256": "076aa1255482571792d2874be5060651d121e59f3475504205ddba9999de50f9",
             "type": "snapshot",
             "version": "24w11a"
         },
         {
             "releaseTime": "2024-03-06T10:37:35+00:00",
-            "sha256": "dfb3a256ed4b30671c7134d5f57199cb6412d39c0ed4fbe6153b22f95d90651b",
+            "sha256": "fcd2ee8c11a7d52fe673c2225545a05863827d5d48fff722a9a0a2caaf7390d0",
             "type": "snapshot",
             "version": "24w10a"
         },
         {
             "releaseTime": "2024-02-28T12:38:12+00:00",
-            "sha256": "d24e73a4ce3803fa5a7d3a804a7f1375f5a593eb0aa9846470dc385cd4b119b5",
+            "sha256": "5a5642ffd6eceb9c450dcc29c95d2ba41c03d472634a0d89d36fe956e5a60efb",
             "type": "snapshot",
             "version": "24w09a"
         },
         {
             "releaseTime": "2024-02-14T12:51:01+00:00",
-            "sha256": "0b2c85b8dfb864e8a45a5764c0d06dc9115d23d790da8defe9fcf9c73a412ccd",
+            "sha256": "3584faa825fa2cd0091aa2ddedcf39e86cad0d2ad9b259b88b624d337ce308cc",
             "type": "snapshot",
             "version": "24w07a"
         },
         {
             "releaseTime": "2024-02-07T14:47:18+00:00",
-            "sha256": "7798ec6306bcadca0b64de237d057a3868507e564acd75157e35439de1fea145",
+            "sha256": "6d652457ea7fd0afb444b0239dd4ecbd3808b85877755ceb6b714fc497aa2a09",
             "type": "snapshot",
             "version": "24w06a"
         },
         {
             "releaseTime": "2024-02-01T12:55:14+00:00",
-            "sha256": "800ee50e6cdec2eac6cd6cd489fbeb5ef82bd5b2d5446b18d387fc478792e106",
+            "sha256": "0c6b2b94a62cb34d751d10e6fb42be9c10723b517d221ae97a20d8e3667cbc0c",
             "type": "snapshot",
             "version": "24w05b"
         },
         {
             "releaseTime": "2024-01-31T13:05:26+00:00",
-            "sha256": "c328a4aa22b27b2147abc74562c00ed0a546a31d4fca42a72db8c9e082ecb6c6",
+            "sha256": "8c76616bd1b2d0b6d3a965cbcbf17ead7d72dba8de80cf6799ded8cc67c8c154",
             "type": "snapshot",
             "version": "24w05a"
         },
         {
             "releaseTime": "2024-01-24T13:42:45+00:00",
-            "sha256": "69f6d77992c1db3a67adea60b8fce1679d7f5f86e1b3025af1922e86dec147d6",
+            "sha256": "00d7ef7eacb851f323cb8d3352ce2437ff0e47adb851ad2136fd6497f6967930",
             "type": "snapshot",
             "version": "24w04a"
         },
         {
             "releaseTime": "2024-01-18T12:42:37+00:00",
-            "sha256": "ddfb88d5415dff34dc0432859a4658281a48b9b2f51615270eeb6b548237cf17",
+            "sha256": "f434db83907c6d683555522410d1f758d3992b944906a6238c756e2518843101",
             "type": "snapshot",
             "version": "24w03b"
         },
         {
             "releaseTime": "2024-01-17T13:19:20+00:00",
-            "sha256": "a477b69286d0893252020ce7fb552db9bf2e31751d5a512f9f28a8825766388a",
+            "sha256": "f2187f917bcda8fea5d1ca188f561073354917948ec49c234f124b057cb5d7bc",
             "type": "snapshot",
             "version": "24w03a"
         },
         {
             "releaseTime": "2023-12-18T15:39:14+00:00",
-            "sha256": "ac3bfe4f24e3f5c02d253edcd1ef48cf64c8c6114b43598e1b0086701941d9b7",
+            "sha256": "fd91fb9a7b2c67eea92eb46c14c3250cf286512693243549df5c517169052ba8",
             "type": "snapshot",
             "version": "23w51b"
         },
         {
             "releaseTime": "2023-12-18T13:36:46+00:00",
-            "sha256": "5f7cfa7df18a035f8bf2dc3637c63c9e2a609f2adaea05c07ff4a7ecbf70f1dc",
+            "sha256": "4bcbdf36fd803dd857051981d8f46a59111e11d19081d7a984456b4ec30b0196",
             "type": "snapshot",
             "version": "23w51a"
         },
         {
             "releaseTime": "2023-12-07T12:56:20+00:00",
-            "sha256": "4edc14e1e5564938d916b84c6011b37ad26ae62f06cbf5e3c4ae35d1107ea10e",
+            "sha256": "29a2941e41a6f1eee0a6f790b0cd5b07e4b0f8680819b9a5f60ad4aa78cfa397",
             "type": "release",
             "version": "1.20.4"
         },
         {
             "releaseTime": "2023-12-06T14:38:01+00:00",
-            "sha256": "53ed3c1d7618aeee9446cc25d5167ab6eef18008ecbfb656eb6f1d7afe55006e",
+            "sha256": "9ba00c5cdd03c535ec6b77bb6a27eb6819528d02ab73792f5d5864ff2f10bfb5",
             "type": "snapshot",
             "version": "1.20.4-rc1"
         },
         {
             "releaseTime": "2023-12-04T12:10:32+00:00",
-            "sha256": "91240cad95eba4c249fac2dac0c20128e75565bc98c3f897bb0f55d7477fa968",
+            "sha256": "458abe39a5c155b9b022577e59c5c1521fcdf24e525ccbe395099eb5dddb06a4",
             "type": "release",
             "version": "1.20.3"
         },
         {
             "releaseTime": "2023-11-30T13:41:45+00:00",
-            "sha256": "876a29c421e7794f50b6d251e50747d3518e54873b1ba482d82f4866db8b7366",
+            "sha256": "ddc4a5a6beecc5c827745e697e1e1b906bedb15e0b8d6831c83cc3bfda39e0c3",
             "type": "snapshot",
             "version": "1.20.3-rc1"
         },
         {
             "releaseTime": "2023-11-28T13:47:32+00:00",
-            "sha256": "f938d30cf4375a6ee5c565826f38c2857bacc0928b0ac2790184075168fb3e7c",
+            "sha256": "9286d6cd28b7d0a6879655c206660e03944c0212d9141b005f74e74e1d136c73",
             "type": "snapshot",
             "version": "1.20.3-pre4"
         },
         {
             "releaseTime": "2023-11-27T14:24:36+00:00",
-            "sha256": "61b243be05a442217b2a65d5833e1c2bc3c8dc1805f937012444dbb035558b55",
+            "sha256": "5f22b99224ae360c9b675f0c1fde475d6912a897b4050db485329635143a8624",
             "type": "snapshot",
             "version": "1.20.3-pre3"
         },
         {
             "releaseTime": "2023-11-22T12:21:26+00:00",
-            "sha256": "5ab8d52b951d6dc20c8a13b37a940475193b870051e0a3d89f3f1b91ebfffe01",
+            "sha256": "1f95024fed341bc357bc02f60c0e3db5b108fb21c5e1f5f2f55803fe7de98fbd",
             "type": "snapshot",
             "version": "1.20.3-pre2"
         },
         {
             "releaseTime": "2023-11-20T15:40:14+00:00",
-            "sha256": "31b18a09a22d73712d7cd05b5be067e4f40eef4a589cda848509814d360d24a0",
+            "sha256": "136f3533bc05efc85b7f1262802c465b8a27cedb1e1dcfbe853d8c1a90a8dfbe",
             "type": "snapshot",
             "version": "1.20.3-pre1"
         },
         {
             "releaseTime": "2023-11-16T14:11:33+00:00",
-            "sha256": "2ab09a735438d7befc0597be2cca4effa490a0729d74e964c61a8327e426c537",
+            "sha256": "97807e6dcc279f6bae15f8e580fd94b07961b63476a705e5fa996092f7fe2631",
             "type": "snapshot",
             "version": "23w46a"
         },
         {
             "releaseTime": "2023-11-08T13:59:58+00:00",
-            "sha256": "980eb55963c9c29e7d0ed4814dd949299bea0a46f75272633eae23cdda2824f3",
+            "sha256": "1df7879127db458aa6acadf94866b4a950bc95336c7f6a53fb8c6ae19dc60ae6",
             "type": "snapshot",
             "version": "23w45a"
         },
         {
             "releaseTime": "2023-11-01T12:30:52+00:00",
-            "sha256": "38b96eb9bf5a3884a18ae8b36664b47c3cfd73f4eab8cf51d76180018c3c9b90",
+            "sha256": "ff6a0b3f142465067b89eb1ddcf2fb8eff15486f68d0125c0c5e46c1f2226e73",
             "type": "snapshot",
             "version": "23w44a"
         },
         {
             "releaseTime": "2023-10-26T13:46:16+00:00",
-            "sha256": "b3123504dbf398a558360b4e1514805f7f00b8a44521d579c37aa60fbf66e52c",
+            "sha256": "283ebf71b9d412d83c4dc0478051dc3a0429b88ae0ff67d02b1261af99300e18",
             "type": "snapshot",
             "version": "23w43b"
         },
         {
             "releaseTime": "2023-10-25T13:34:37+00:00",
-            "sha256": "7dd2442748183dced08b6aa8b0150896d7f02bbf433bc9bca4c4f959ef060033",
+            "sha256": "f003141991fbaf7fcc571d4e9a8d87562ceb6a463e7098061037c509abec38e4",
             "type": "snapshot",
             "version": "23w43a"
         },
         {
             "releaseTime": "2023-10-18T11:37:28+00:00",
-            "sha256": "6f8250222339a2ceb32c9512cc84670741c9c2c592658d42d1f50162838f2744",
+            "sha256": "c5bf057eb3c6bc6f973b8fd8c066412fdca70d76af3bd28773090400c5399ad5",
             "type": "snapshot",
             "version": "23w42a"
         },
         {
             "releaseTime": "2023-10-11T12:32:46+00:00",
-            "sha256": "9ec5159cd2e93146e9d2cae2141a57d7132eefed129f485c1f43a04561631c5e",
+            "sha256": "6f4a1925c6dfdb2b1079e6ac8325c2efffd59dba0a2d58eae2b617ca0c798a10",
             "type": "snapshot",
             "version": "23w41a"
         },
         {
             "releaseTime": "2023-10-04T12:48:53+00:00",
-            "sha256": "36d133a893d889d5448d1976f1dc23abd1f80c8bb80347662c2ec2b0e4db4679",
+            "sha256": "5fc03bd32d0a398cbfbf3d8dd08fe45535f1bcd016cbdb2926423baecd37120d",
             "type": "snapshot",
             "version": "23w40a"
         },
         {
             "releaseTime": "2023-09-20T09:02:57+00:00",
-            "sha256": "1bfcd1c13b6ef4a50ca27b3e0f8b218dd85ace09091af314fee894af7f2428e2",
+            "sha256": "d1353c69b8564dbc7ccb6e0d131bc76109015376d4deb9e33884b57a7805f434",
             "type": "release",
             "version": "1.20.2"
         },
         {
             "releaseTime": "2023-09-18T12:34:57+00:00",
-            "sha256": "6a51b45d35a99b72cf79e5e7e655b2bb5a61425d1d37645060eb5799b44ad48d",
+            "sha256": "74caf7b4a5ee1fcbae73601c113078494044ef6c61bba4c92fc12ad024805bb4",
             "type": "snapshot",
             "version": "1.20.2-rc2"
         },
         {
             "releaseTime": "2023-09-15T13:10:30+00:00",
-            "sha256": "fce242322564137442f87fc66b1d7f1254abc92773ed3b1324ec867a4ee5e37a",
+            "sha256": "0277b3337c999d2830a84c303817783ee3b7772dfb78763f68c045a7bee27273",
             "type": "snapshot",
             "version": "1.20.2-rc1"
         },
         {
             "releaseTime": "2023-09-13T15:06:51+00:00",
-            "sha256": "ff65495a83fb15b6c744f011453facaf704a72ff18e0ece927d03c99bcf4277b",
+            "sha256": "7ba8e141833d7ecb972ca98f6cda4d9f0e6ee720a39411cc78d37ef10e7a6cad",
             "type": "snapshot",
             "version": "1.20.2-pre4"
         },
         {
             "releaseTime": "2023-09-12T12:15:08+00:00",
-            "sha256": "6d88109c76fce2e9bca06f23e0032a89fafc168a683cd19dd125da7f849cc7d2",
+            "sha256": "5f16e6e1612cf4e78a12be17ecc0884e661164b73122d94026dcd796180f7ba7",
             "type": "snapshot",
             "version": "1.20.2-pre3"
         },
         {
             "releaseTime": "2023-09-07T12:42:32+00:00",
-            "sha256": "12d665007eacb1d7a8b12069bc2b66f1c9ee6be6ee920a78cdd69800336b9e3e",
+            "sha256": "f0108f1ebb7b64f015dafb437efd18b91c340253b57cf5a5e7bb78f7916796a2",
             "type": "snapshot",
             "version": "1.20.2-pre2"
         },
         {
             "releaseTime": "2023-09-05T12:06:20+00:00",
-            "sha256": "4bbd79e2940869074884be7fa1ba32b610b0b67e33ed4be5b8a2bf15c12c2113",
+            "sha256": "870370052f646c378041cd9267a76582138b61498002d9d0189ebef69041b2df",
             "type": "snapshot",
             "version": "1.20.2-pre1"
         },
         {
             "releaseTime": "2023-08-30T11:24:35+00:00",
-            "sha256": "fb90f202bce9d973db3704badff0a8b86b496034c252567308bc7218b6735554",
+            "sha256": "b06e87ddc05accd49bb58837cd6850bbca9ceeaf3f621523f0e786061d560022",
             "type": "snapshot",
             "version": "23w35a"
         },
@@ -1393,7 +1399,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "e9bf6192ad393bbd55c0496d73b21faf3ad0dd84cd576624fd7c6a20b811f631",
+            "sha256": "4d6d641d3a98c3e4708b5a5c2aeb783889c7b78ef9f0f891f1709bd481fef6bf",
             "type": "snapshot",
             "version": "23w33a"
         },
@@ -1406,7 +1412,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "16a1caf1fcb35e03fa6c8c15fc000cce0dc75135140d98f1f325f643f7ed171b",
+            "sha256": "a85e76cac951d95b8702b06bffe2eead114fc55c26ad9d566827885f30a38ea8",
             "type": "snapshot",
             "version": "23w32a"
         },
@@ -1419,7 +1425,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "986ae10c408b59ea856f5de9e340e065e917d45a198b724d8015dd2e50ba5677",
+            "sha256": "7d50277f8174606b588a2e59fcc26c02fdb766f20f6fb9047029916ebfd25af5",
             "type": "snapshot",
             "version": "23w31a"
         },
@@ -1432,7 +1438,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "98899b315d0586027d10aabd7982bf6839eff425d3ef2639cf2d5898514751fb",
+            "sha256": "65109f1afd977d66dc93261573fa3e12f052cd7ea4c6d30165cd145d4c0b6e1f",
             "type": "release",
             "version": "1.20.1"
         },
@@ -1445,7 +1451,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "86a3278661191bed651d1f65186733c5b6624f44431fa5d169eb35c556eb43b8",
+            "sha256": "76e454edc20396b098b7d44453c3260abce288ad9c1b1a94806f4e674afd2a1f",
             "type": "snapshot",
             "version": "1.20.1-rc1"
         },
@@ -1458,7 +1464,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "aa6ac689a7c08d26d9bd91c050c8b65d122728c8343a4616230d164464950c43",
+            "sha256": "98fd558d3f669200c28cc91e54666d7607e3bacddc3930f0c51f62af14fe2e05",
             "type": "release",
             "version": "1.20"
         },
@@ -1471,7 +1477,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "6970e2239ad3629652bba50438fa6b1da766c0e8d3eaae14f23c87bbb1992b8d",
+            "sha256": "2f89e2d421586252a745a5288194bfec3408c8cc6be34e4c5aa80b02e7d90adb",
             "type": "snapshot",
             "version": "1.20-rc1"
         },
@@ -1484,7 +1490,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "d5676bc7f8506913f54bbca250e865ae05ccb8dc3726a13fc4b89aad70f8194b",
+            "sha256": "493c98f1cf3b95029c284129df75c3e5aeef370dfe20cea7d1aff609d008fb18",
             "type": "snapshot",
             "version": "1.20-pre7"
         },
@@ -1497,7 +1503,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "a0d0f344858636f2cf2d509f245a54441551031438c21de9ddc0d5c5695202e5",
+            "sha256": "69936b5bf09e876516ca5c0e89728493e060d342fbfa3785c883a07eaa29ec7c",
             "type": "snapshot",
             "version": "1.20-pre6"
         },
@@ -1510,7 +1516,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "c7b56c9f10fa968f5e90cc21dfcb0beac23bba7f5dd781fdb9bc5f642d9bc8cf",
+            "sha256": "d90f6ad768078dfe47981093e2e647d6c44fa2a1449ba23a0f278d29e4a6a221",
             "type": "snapshot",
             "version": "1.20-pre5"
         },
@@ -1523,7 +1529,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "8c1a5dade1a39bbde84e63c5d6985205487bffc2c3e269a2d205ab04a60e671c",
+            "sha256": "7273c025aef1877892eb9b7763a9068e8f65e0eda288dc0e525674272cb90196",
             "type": "snapshot",
             "version": "1.20-pre4"
         },
@@ -1536,7 +1542,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "a3e227396e9d9a11b3312497a931c54822bf95117ce7321fc659ee52beacf7dd",
+            "sha256": "4537b0b8983bc4809f852e257aa871507406ffdcf49ec3849625cccc1f15ac56",
             "type": "snapshot",
             "version": "1.20-pre3"
         },
@@ -1549,7 +1555,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "9b5522e4458f64ed05c0ad05dfbf04ae29220e6008c027cacd62634cfc9570f6",
+            "sha256": "5af8155cf37a336e77ee58720e660e00bff84f0133c14d9056b2ddaddfe1302b",
             "type": "snapshot",
             "version": "1.20-pre2"
         },
@@ -1562,7 +1568,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "aa5387197cc2c724d967713855d5cef683df0fc9c8e4608b1333c9425e1c83bf",
+            "sha256": "7ca046474882c51cd961fa7187f1391f91879da222abeae17d64336109686928",
             "type": "snapshot",
             "version": "1.20-pre1"
         },
@@ -1575,7 +1581,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "6ed8dd52956cc2edbe713d0a735b250dc2ec9009624f1a31e8b9158c5dde5ee9",
+            "sha256": "9ab36ab16c5ede8ec56fee209c8d60adf5689ef801e935c8d7a7b39b4561ea62",
             "type": "snapshot",
             "version": "23w18a"
         },
@@ -1588,7 +1594,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "90ab8656275206fa5a7ac40b0eb8563525597b80c7b8c0f21e531caa2bffcf09",
+            "sha256": "4f323b40f028c57655612bcc76a666c824e516e32003cdae202072ea8aed3814",
             "type": "snapshot",
             "version": "23w17a"
         },
@@ -1601,7 +1607,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "7c98cb44a9abbc76ca7ec6c71b6b830294ef58818350041a96d2cda700383775",
+            "sha256": "a161cafd9e4306e8d4dfd42ce50323ac080a9610755cf58da6b46cac4e6dadeb",
             "type": "snapshot",
             "version": "23w16a"
         },
@@ -1614,7 +1620,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "c593b9c0949c96ba184f0a759377832188d27346617d0bd3036b5c4f33148376",
+            "sha256": "d4dcce10cba2fb078083e4f115555b2610305cd507df39722298924cd1d07a1d",
             "type": "snapshot",
             "version": "23w14a"
         },
@@ -1627,7 +1633,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "6161841369c8287525c2323bcc8f9572ecc2156e37333ee0695fe02017ab3729",
+            "sha256": "a53535e3660d6fcf1e32145fedcfa943007ac49b7361fa8375e425646339a43b",
             "type": "snapshot",
             "version": "23w13a_or_b"
         },
@@ -1640,7 +1646,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "2df40bbc425a522e5805e3ea3300e2889e510d7d1e73c75ce5ee0155425b24aa",
+            "sha256": "7d7d0904689cc32c4c2e41ec7f32300aea34dff8ede5626b8ac2d2e429082532",
             "type": "snapshot",
             "version": "23w13a"
         },
@@ -1653,7 +1659,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "55c55e4e571af513665a32f35460c08de36ecfcdf471d769a3831f8f4df7386c",
+            "sha256": "71772ffbb8860f29edf7bef754f1176311a6eb6a1d35b924f7032a9901e56195",
             "type": "snapshot",
             "version": "23w12a"
         },
@@ -1666,7 +1672,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "4f2ccad9781c08ae4bc3bc35fbe428dbe05542dd8b87da1c4b70c67b75ca4a7b",
+            "sha256": "0c04395e1d594479a14c039c4c159decdec609c5a3145b0b2272bcab654d7172",
             "type": "release",
             "version": "1.19.4"
         },
@@ -1679,7 +1685,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "2bd79517f34d4660aa4afd4fc0213edad8c0bc89a006c7819540216b2d4edc35",
+            "sha256": "8c7479707f2d623eebe1b29afe0eefe258add0c44bb095fca658dd28d760e14b",
             "type": "snapshot",
             "version": "1.19.4-rc3"
         },
@@ -1692,7 +1698,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "58e186c3855c9bfbcf45d887eb9c58aa05b90dae3190a958bec614d0baba0e05",
+            "sha256": "271859798b97f1049d483b056e2677656b374794146f88aae3aabfce4784aa3b",
             "type": "snapshot",
             "version": "1.19.4-rc2"
         },
@@ -1705,7 +1711,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "f89ffc8b57fd95589435e7ec350006d534975509680131d2ae40f99c4abc0a4a",
+            "sha256": "bc4ceeec24c70857553a6a90a4a6e431a225fb703ea3f7eeb015019bf1bab602",
             "type": "snapshot",
             "version": "1.19.4-rc1"
         },
@@ -1718,7 +1724,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "52cfcf7111d54e97bed43c7d5eb14bf89e716ba44a861e44854f35fb21943a8e",
+            "sha256": "4ed48a955a4d1dfbccbccecf57dc3cd8b0ed1b0d943f8f80f66622a2bad95c72",
             "type": "snapshot",
             "version": "1.19.4-pre4"
         },
@@ -1731,7 +1737,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "d6e6d1234882447a1a5aea66ef5cefcee7a6c872d09872a56ee289aae6b96f0a",
+            "sha256": "337e42a1c4eeee46280917a792ecbf0d56e42ec36421fc6721be0c9f5aa707a7",
             "type": "snapshot",
             "version": "1.19.4-pre3"
         },
@@ -1744,7 +1750,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "5e73a756757ee22b305cb667817d692b8a1d220f180f9c38ae103a42411029e4",
+            "sha256": "8c865628f9ae129da023ee1cca4c5183c332f5d586b4e400c7f046bc1cdd50ba",
             "type": "snapshot",
             "version": "1.19.4-pre2"
         },
@@ -1757,7 +1763,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "65aff96d922f6456dac58aed086b9853a0c4b69b91e525a3ce6bb5a08dbe2976",
+            "sha256": "62f56bbf4050cf5b874ea1dcfb8a8f435b1a244f7631f2b09b1e36a46b011726",
             "type": "snapshot",
             "version": "1.19.4-pre1"
         },
@@ -1770,7 +1776,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "c8ead69f7a7604d19646e08e42e5fff9e33b877b2da09393a25da452747d3c72",
+            "sha256": "0fc4fca6832e27039273e63089e4032589f6110f73873d60ee7bba13bef9e442",
             "type": "snapshot",
             "version": "23w07a"
         },
@@ -1783,7 +1789,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "8a9db8a391595c784401fba82f3dc6d0cf64d65d11a775f0fbece4c70098945e",
+            "sha256": "de14161d7f24fc1dee48ce07812f5944b92b46d64ebe320251b316a6d517bdd4",
             "type": "snapshot",
             "version": "23w06a"
         },
@@ -1796,7 +1802,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "6bc2d2b6a4000676f6191d4bc8d7e4726afd5ada0a0153991a0487724a566ead",
+            "sha256": "4b422c7d4692d4d481dd5414e7fcb525501107ceb96d5e8e0f5fcd8804ddf062",
             "type": "snapshot",
             "version": "23w05a"
         },
@@ -1809,7 +1815,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "f895710268b1a6faad3d5585575c5527dbfcce17923b157b47eaaa4e9f667e26",
+            "sha256": "17decd76b44ef958b9630b2791b341ebdddc31b1916f82531abdb8c32ff4c5b5",
             "type": "snapshot",
             "version": "23w04a"
         },
@@ -1822,7 +1828,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "7e35a04bb553870a5b83e339df2ea9b64b2d449bb8a0e8bde9d4ca1c2897bd73",
+            "sha256": "18f9e761da0d761f3e849247e7a8bf70c97d71e2f80e9a98ce0111418f49191d",
             "type": "snapshot",
             "version": "23w03a"
         },
@@ -1835,7 +1841,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "9c7dc982b6d35c9689c12b7ef691182f714351ac90cc6e4105fee766db0b023b",
+            "sha256": "351981c72b25c4791a9dff3a703751d9f8cd8c7a4b8ddb72c56b86eefd02ba21",
             "type": "release",
             "version": "1.19.3"
         },
@@ -1848,7 +1854,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "30d6ecd3874249efc86a4804ba631eeff2f8f8f77a3f098f1914eb2a0f4568a3",
+            "sha256": "739a17fdac6d72f533ede14e95bdae848ad281dfdd504c74f6beed9403f3a459",
             "type": "snapshot",
             "version": "1.19.3-rc3"
         },
@@ -1861,7 +1867,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "b30224893a2c637b7f4bbd46a7ccfc4cdc58f75e428ed9a78dc5007cdee5023f",
+            "sha256": "fc2553d78a2a9a75ab47e8413dcdf874c5ddfaeb9f8ecdc14c0af709ee92add5",
             "type": "snapshot",
             "version": "1.19.3-rc2"
         },
@@ -1874,7 +1880,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "2f053c21c1e7e6cd2bc44055e4f1c3ba56dda315c8ac62111f3ba07675b4a91b",
+            "sha256": "457fdd23ddc98489303828cb9334acd98ddf59784061a146bfcccda57dfb80dd",
             "type": "snapshot",
             "version": "1.19.3-rc1"
         },
@@ -1887,7 +1893,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "4b9a71b5deeb2dd25c1232e8bbc0c2756565728d69c14d3709381e44d43e2548",
+            "sha256": "980c0d231335c864b2c82805eb293d8e443817ad008b31e97f7bf2f3871223f3",
             "type": "snapshot",
             "version": "1.19.3-pre3"
         },
@@ -1900,7 +1906,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "d6aca4f3d4b99e08e83e6f05ce86d1714a2722f448103aed7281a8240c9875a4",
+            "sha256": "1553452529e0f709dc533781ca21ff8e19aae27e92268d051ecf45e2567ed209",
             "type": "snapshot",
             "version": "1.19.3-pre2"
         },
@@ -1913,7 +1919,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "43fbc906c3dbc976d78668b8a77e1a560b21bdaf7a059680122a9855e0ad1ca0",
+            "sha256": "03ab827f2c0dcb1f8011175f532201cfdf4144217947e132a5338a528c68f624",
             "type": "snapshot",
             "version": "1.19.3-pre1"
         },
@@ -1926,7 +1932,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "07a32dbebc31028e93e595a47a847d168fb819ee1380957442976a35c535b8e2",
+            "sha256": "35b579ebeecf479c174125b472e673acca6ccb772781f871dc992caf13747e40",
             "type": "snapshot",
             "version": "22w46a"
         },
@@ -1939,7 +1945,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "bad53fbacb51c84b260e04aa560d70e244e9c65ef0b590c5b4a2e0ced8916a74",
+            "sha256": "0d943950b2e54f18b623aff1de44307b195d670e0fc2266dc2dcec2e59de5efe",
             "type": "snapshot",
             "version": "22w45a"
         },
@@ -1952,7 +1958,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "3a32f03510c7869bbfe832a6dd99b21a91547f28a176f96597032a37172b7d6c",
+            "sha256": "e06883be1a274f849773471a2194fa38e716573b8e19504f6282902b0b320b47",
             "type": "snapshot",
             "version": "22w44a"
         },
@@ -1965,7 +1971,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "c153bf4aead362c3c7f2816e4a37d0ac61331085979544d863e91c67027fe878",
+            "sha256": "66b1d0b39694d43ac135a0f3723cd55abc5ad0bedaffa84d77731bcc60df9261",
             "type": "snapshot",
             "version": "22w43a"
         },
@@ -1978,7 +1984,7 @@
                     "uid": "org.lwjgl3"
                 }
             ],
-            "sha256": "de93422b0d2c1c763ffd8b8674ba13d9a9e5d0e2172f8e10160e923bfc51920c",
+            "sha256": "6f00f2a667eb76a5d94f82db3d4d9d1e97c3bff64113fe589bc0f9fbb59a3075",
             "type": "snapshot",
             "version": "22w42a"
         },
