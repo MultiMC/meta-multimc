@@ -4,6 +4,28 @@
     "uid": "net.neoforged",
     "versions": [
         {
+            "releaseTime": "2026-12-09T15:17:17.580657+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "f95dd7a31e029c3e9fc08790738cd83b3766e734e777f662f4c5edc6f23559bb",
+            "version": "26.4.0.2-beta"
+        },
+        {
+            "releaseTime": "2026-12-09T15:14:08.270781+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "0c7e5af25017d8fb4331715f1460c0a047d3a819d3873ab56c9bb6ab31bebbd8",
+            "version": "26.4.0.1-beta"
+        },
+        {
             "releaseTime": "2026-12-08T16:47:41.854108+00:00",
             "requires": [
                 {
