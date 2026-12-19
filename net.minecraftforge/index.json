@@ -5,6 +5,18 @@
     "versions": [
         {
             "recommended": true,
+            "releaseTime": "2026-12-19T04:33:23+00:00",
+            "requires": [
+                {
+                    "equals": "1.20.1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "3f1d181866b93b8ebe23253a805d2e277ff08373070ff6faae92588465f2bd09",
+            "version": "47.4.32"
+        },
+        {
+            "recommended": true,
             "releaseTime": "2026-12-18T21:13:18+00:00",
             "requires": [
                 {
@@ -665,7 +677,6 @@
             "version": "49.2.12"
         },
         {
-            "recommended": true,
             "releaseTime": "2026-10-13T16:25:27+00:00",
             "requires": [
                 {
