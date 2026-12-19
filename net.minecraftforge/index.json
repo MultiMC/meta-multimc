@@ -4,6 +4,243 @@
     "uid": "net.minecraftforge",
     "versions": [
         {
+            "recommended": true,
+            "releaseTime": "2026-12-18T21:13:18+00:00",
+            "requires": [
+                {
+                    "equals": "1.20.6",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "39043962b46acfa66b9d1dda0fa66479abb8c036afaa916e9e3bffef8d9586e9",
+            "version": "50.2.17"
+        },
+        {
+            "releaseTime": "2026-12-18T21:07:21+00:00",
+            "requires": [
+                {
+                    "equals": "26.4.1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "63d37b787a8678b8f95326e35d20844870782752d13c2ef0ef5e2d4bee9ac2e4",
+            "version": "68.0.1"
+        },
+        {
+            "releaseTime": "2026-12-18T21:01:33+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "7bd00b8680682535b92956b1762394e6eed727ebf7bf526c08cde1e49d261225",
+            "version": "67.0.8"
+        },
+        {
+            "recommended": true,
+            "releaseTime": "2026-12-18T20:57:05+00:00",
+            "requires": [
+                {
+                    "equals": "26.3",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "3e1f28131f8c89a3f818d4cfd047cc16e95f73c2d25c653ffcd8159b55f12abb",
+            "version": "66.1.13"
+        },
+        {
+            "recommended": true,
+            "releaseTime": "2026-12-18T20:53:08+00:00",
+            "requires": [
+                {
+                    "equals": "26.2",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "1f240aa361c7703be37823807adeca12a07fdcbdfc803c482b3a13d85ea26a54",
+            "version": "65.1.10"
+        },
+        {
+            "recommended": true,
+            "releaseTime": "2026-12-18T20:47:56+00:00",
+            "requires": [
+                {
+                    "equals": "26.1.2",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "6918ddb5f515201535b7165126ea58ad8b9b8c400dfb6d9059caebb15cf0f21a",
+            "version": "64.1.8"
+        },
+        {
+            "recommended": true,
+            "releaseTime": "2026-12-18T20:40:21+00:00",
+            "requires": [
+                {
+                    "equals": "1.21.11",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "5700abebb83e4b7277abaf3e0f1e5f521489b48b882fd9c2ebd62598d1413cba",
+            "version": "61.2.6"
+        },
+        {
+            "recommended": true,
+            "releaseTime": "2026-12-18T20:32:38+00:00",
+            "requires": [
+                {
+                    "equals": "1.21.1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "51a2ff42dc0a7c3a979819ee41a3bfceeb1ec4ee4a19b42f9a4f275c67ed3da3",
+            "version": "52.1.22"
+        },
+        {
+            "releaseTime": "2026-12-18T20:15:18+00:00",
+            "requires": [
+                {
+                    "equals": "1.20.1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "f02a7cc72f4178028cdcaf6b0f0ffe74ff1e300bb558ba1798a8cc63e1c3b5c8",
+            "version": "47.4.30"
+        },
+        {
+            "releaseTime": "2026-12-17T22:38:36+00:00",
+            "requires": [
+                {
+                    "equals": "26.4.1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "d79d4b509435a53b8d1add5f390679dbf013d4c9d3dbf7ff2f211435f3b33a2e",
+            "version": "68.0.0"
+        },
+        {
+            "releaseTime": "2026-12-17T21:20:53+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "a8d3149d941866de0e3d392b0c895aa62ca729dc57a15ee14472c695449ba9c6",
+            "version": "67.0.7"
+        },
+        {
+            "releaseTime": "2026-12-16T04:08:42+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "2c062ae95fdcad673d424c21dac13f22f56be05c749d376c42ebd3f327a65549",
+            "version": "67.0.6"
+        },
+        {
+            "releaseTime": "2026-12-14T18:52:20+00:00",
+            "requires": [
+                {
+                    "equals": "26.1.2",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "b27e822e6e311645fa2831cf300d7e04a780c17134b63bcd46403a3c5e2cbddc",
+            "version": "64.1.7"
+        },
+        {
+            "releaseTime": "2026-12-14T18:46:13+00:00",
+            "requires": [
+                {
+                    "equals": "26.2",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "f31b52266e8abd5f7b653595502370b022801793abe6565c7d83109984084f13",
+            "version": "65.1.9"
+        },
+        {
+            "releaseTime": "2026-12-14T18:30:00+00:00",
+            "requires": [
+                {
+                    "equals": "26.3",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "ecff25dfa0ef38e2ce6e098c5f58165c7b3c6df82cd66867a983d08165700c65",
+            "version": "66.1.12"
+        },
+        {
+            "releaseTime": "2026-12-14T18:24:46+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "db44ff84a0767abf7ff13e12be88ec4037a9863007a7dfa488119ce109e699b9",
+            "version": "67.0.5"
+        },
+        {
+            "releaseTime": "2026-12-12T23:55:41+00:00",
+            "requires": [
+                {
+                    "equals": "26.2",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "e072a2f5a897cb62621543ec9390cc7ca80036a55a04708edf361d5f600d9fb3",
+            "version": "65.1.8"
+        },
+        {
+            "releaseTime": "2026-12-11T19:06:03+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "19479a83332e2eaaa3cfc5e9052345fbc0b6aa6af9b7b789f66df8508dd29f44",
+            "version": "67.0.4"
+        },
+        {
+            "releaseTime": "2026-12-11T18:55:23+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "6dcfecfa0afbcf6fb122256a74f8b68d534fecb8db96d029808d74d4c9666aca",
+            "version": "67.0.3"
+        },
+        {
+            "releaseTime": "2026-12-11T01:09:48+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "90b2b0d4a4e1284127ea9b698e08b945fa34a8e5a2dc04b2d8c7ca0918baffd0",
+            "version": "67.0.2"
+        },
+        {
+            "releaseTime": "2026-12-11T00:57:39+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "8c55b990b9572769745d440dc903471c1fa81dd63eb9e32bb2ba41709391b795",
+            "version": "67.0.1"
+        },
+        {
             "releaseTime": "2026-12-10T02:00:50+00:00",
             "requires": [
                 {
@@ -15,7 +252,6 @@
             "version": "67.0.0"
         },
         {
-            "recommended": true,
             "releaseTime": "2026-12-08T17:20:53+00:00",
             "requires": [
                 {
@@ -27,7 +263,6 @@
             "version": "65.1.7"
         },
         {
-            "recommended": true,
             "releaseTime": "2026-12-07T20:00:22+00:00",
             "requires": [
                 {
@@ -227,7 +462,6 @@
             "version": "49.2.13"
         },
         {
-            "recommended": true,
             "releaseTime": "2026-10-15T03:34:14+00:00",
             "requires": [
                 {
@@ -239,7 +473,6 @@
             "version": "50.2.14"
         },
         {
-            "recommended": true,
             "releaseTime": "2026-10-15T03:24:51+00:00",
             "requires": [
                 {
@@ -311,7 +544,6 @@
             "version": "60.1.18"
         },
         {
-            "recommended": true,
             "releaseTime": "2026-10-15T02:31:46+00:00",
             "requires": [
                 {
@@ -323,7 +555,6 @@
             "version": "61.2.4"
         },
         {
-            "recommended": true,
             "releaseTime": "2026-10-15T02:24:29+00:00",
             "requires": [
                 {

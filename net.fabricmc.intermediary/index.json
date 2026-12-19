@@ -1348,6 +1348,76 @@
         },
         {
             "recommended": true,
+            "releaseTime": "2025-10-30T16:49:06+00:00",
+            "requires": [
+                {
+                    "equals": "26.4.1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "e5ba405e0afa1fe181f9f031e4fe45611559c853b304df0587f7e3d9e9db3eb2",
+            "type": "release",
+            "version": "26.4.1",
+            "volatile": true
+        },
+        {
+            "recommended": true,
+            "releaseTime": "2025-10-30T16:49:06+00:00",
+            "requires": [
+                {
+                    "equals": "26.4.1-rc-4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "4e6fc393ef761775b5ea85fe24501f809857305a7141b906e251b60669fe39b9",
+            "type": "release",
+            "version": "26.4.1-rc-4",
+            "volatile": true
+        },
+        {
+            "recommended": true,
+            "releaseTime": "2025-10-30T16:49:06+00:00",
+            "requires": [
+                {
+                    "equals": "26.4.1-rc-3",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "62d24a3fb19f55648c205936fdda824f844b2f768c3900aa010a547e809b6868",
+            "type": "release",
+            "version": "26.4.1-rc-3",
+            "volatile": true
+        },
+        {
+            "recommended": true,
+            "releaseTime": "2025-10-30T16:49:06+00:00",
+            "requires": [
+                {
+                    "equals": "26.4.1-rc-2",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "ce5443b2b73fdfc031124783fbe38ce1db3872436d3622fbe2777659f503af83",
+            "type": "release",
+            "version": "26.4.1-rc-2",
+            "volatile": true
+        },
+        {
+            "recommended": true,
+            "releaseTime": "2025-10-30T16:49:06+00:00",
+            "requires": [
+                {
+                    "equals": "26.4.1-rc-1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "80efc6beaddade9bd9bcc92bad5ed432ee5eef932b35eda4cbed3eb8c3efdf3e",
+            "type": "release",
+            "version": "26.4.1-rc-1",
+            "volatile": true
+        },
+        {
+            "recommended": true,
             "releaseTime": "2025-10-28T15:46:26+00:00",
             "requires": [
                 {

@@ -4,6 +4,28 @@
     "uid": "org.quiltmc.quilt-loader",
     "versions": [
         {
+            "releaseTime": "2026-12-18T19:11:36+00:00",
+            "requires": [
+                {
+                    "uid": "net.fabricmc.intermediary"
+                }
+            ],
+            "sha256": "5a0324eaed4d924350799c4fe7e2b2a682cab5438eb4196c2c4b2c9b7c2e34ab",
+            "type": "snapshot",
+            "version": "0.31.0-beta.8"
+        },
+        {
+            "releaseTime": "2026-12-17T23:05:12+00:00",
+            "requires": [
+                {
+                    "uid": "net.fabricmc.intermediary"
+                }
+            ],
+            "sha256": "48b69c1b9f850510268d5b21b494ffa5778125c4eefb0fda8bed4e79e22115e7",
+            "type": "snapshot",
+            "version": "0.31.0-beta.7"
+        },
+        {
             "releaseTime": "2026-11-04T23:04:58+00:00",
             "requires": [
                 {

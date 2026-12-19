@@ -4,6 +4,369 @@
     "uid": "net.neoforged",
     "versions": [
         {
+            "releaseTime": "2026-12-18T15:56:38.280647+00:00",
+            "requires": [
+                {
+                    "equals": "26.4.1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "226d4eeaacf5f8aa73c6232468224a6c4b48c8e237fbef21ef3358371a0215c7",
+            "version": "26.4.1.3-beta"
+        },
+        {
+            "releaseTime": "2026-12-18T15:53:45.285342+00:00",
+            "requires": [
+                {
+                    "equals": "26.4.1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "f6e9ece860fbb4cc91df0d177c6d490b15512e49d3ca500c882deb6bf5517d9f",
+            "version": "26.4.1.2-beta"
+        },
+        {
+            "releaseTime": "2026-12-18T12:47:13.640401+00:00",
+            "requires": [
+                {
+                    "equals": "26.4.1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "c77b6f2a403b236834da21927a1759bcf9d8a6b5e6728bd42ca7044933e958fd",
+            "version": "26.4.1.1-beta"
+        },
+        {
+            "releaseTime": "2026-12-17T22:20:34.849087+00:00",
+            "requires": [
+                {
+                    "equals": "26.4.1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "4a4e76b884cf8078f243443bcae54489374ec50be3864c797efe653c4e4f26d4",
+            "version": "26.4.1.0-beta"
+        },
+        {
+            "releaseTime": "2026-12-15T15:55:11.660344+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "f4e3fa14e40cd46aa1ae7eafd2959ce5428f52b0883e14436a467348269dfca2",
+            "version": "26.4.0.34-beta"
+        },
+        {
+            "releaseTime": "2026-12-14T21:55:45.181389+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "71c9e8c7b00cf5574b544c32910f91d2a62870ccd03b1016be617a9f9d615203",
+            "version": "26.4.0.33-beta"
+        },
+        {
+            "releaseTime": "2026-12-14T16:59:52.371018+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "1327ad49aa145de745bc9d9bf0c407ffd04988c406feaaa16342a1c73646feab",
+            "version": "26.4.0.32-beta"
+        },
+        {
+            "releaseTime": "2026-12-13T20:03:31.889730+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "f932caee4d06cb854da4e2faf4d2a3650fd700299b15957d5657b4d09151ad2f",
+            "version": "26.4.0.31-beta"
+        },
+        {
+            "releaseTime": "2026-12-13T18:49:21.462740+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "f34f0c7c9732d95e956de01dc02750ad7b35f0fef147480fc8b327bd2d131dc0",
+            "version": "26.4.0.30-beta"
+        },
+        {
+            "releaseTime": "2026-12-13T16:08:45.676054+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "f566f9e4837cb90a78ece260d26a37baea9b67a251256c8126905f556d7a81b5",
+            "version": "26.4.0.28-beta"
+        },
+        {
+            "releaseTime": "2026-12-13T16:05:38.949934+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "e9f1a6e4540489c566404154d53eec6a32e6f2723a952327bcd4832e06d0acf9",
+            "version": "26.4.0.27-beta"
+        },
+        {
+            "releaseTime": "2026-12-13T15:29:55.347436+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "3d1aeb4e73be8da366429708789ad4856eedd717af7a45a5bc69adf9edb102a5",
+            "version": "26.4.0.26-beta"
+        },
+        {
+            "releaseTime": "2026-12-12T21:20:12.128763+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "c68de3ca7594fcd626cf58c94c7112dee3b5414f32491e3d469bfd8a10d57357",
+            "version": "26.4.0.25-beta"
+        },
+        {
+            "releaseTime": "2026-12-12T17:18:42.311206+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "0c2f17b1722b2cf64d5958a3efb715c790d9c25657459bb29fb0a1bab5f0046b",
+            "version": "26.4.0.24-beta"
+        },
+        {
+            "releaseTime": "2026-12-12T16:28:43.977811+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "63846dba43f4e5ca878749f4daaa7dfd9639664129318165c1e215a07bf20ad0",
+            "version": "26.4.0.23-beta"
+        },
+        {
+            "releaseTime": "2026-12-12T16:24:50.366450+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "9d9b52111303901a9112a9721ea5928a4015ffec9dd0f6eca325f485feff0eef",
+            "version": "26.4.0.22-beta"
+        },
+        {
+            "releaseTime": "2026-12-11T20:55:23.555539+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "3c2cbc68664aeedaf1a6769c5d541980ccdb95079c2e85924c6b066a3e532b63",
+            "version": "26.4.0.21-beta"
+        },
+        {
+            "releaseTime": "2026-12-11T20:50:44.016726+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "89acd3271405ce88520cecc1c54a4527b8da0274eba334cc336afe3638abec78",
+            "version": "26.4.0.20-beta"
+        },
+        {
+            "releaseTime": "2026-12-11T16:58:39.535602+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "64a314eafbd59456c35a838c307dc277e3f1fd21066af4fa89350ee45a7215e0",
+            "version": "26.4.0.19-beta"
+        },
+        {
+            "releaseTime": "2026-12-11T16:54:43.347933+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "96834df7da7d439fbaa53d96b5766adcc6c1731c8f1c44ee706fc272f27df2f6",
+            "version": "26.4.0.18-beta"
+        },
+        {
+            "releaseTime": "2026-12-11T16:52:02.494300+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "17d90d26d2afc6291bf3fd43998618d76e7db41c015354f840f39e9e7139091c",
+            "version": "26.4.0.17-beta"
+        },
+        {
+            "releaseTime": "2026-12-10T23:32:59.051465+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "2e12625c1dc9d356bb9653025e6c1816e88e63c45bf3afd68cd599a401077cdb",
+            "version": "26.4.0.16-beta"
+        },
+        {
+            "releaseTime": "2026-12-10T22:30:59.317206+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "de611b5eb597a9f99b3b44be7cd61d8e1ca0b785fdc4f8d2011298bd345c9da9",
+            "version": "26.4.0.15-beta"
+        },
+        {
+            "releaseTime": "2026-12-10T22:27:34.977204+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "f16244ab92be26c23df94cd1d3824e6df831db9a0318b5168ba861b380bd5bb0",
+            "version": "26.4.0.14-beta"
+        },
+        {
+            "releaseTime": "2026-12-10T22:24:31.054054+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "881eb4d429918bade3185fac883852bb8c131c16a75c6c962f7ca0d5f8798e20",
+            "version": "26.4.0.13-beta"
+        },
+        {
+            "releaseTime": "2026-12-10T22:20:58.430040+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "4eb46d452cc23270a8e18b4d98f515846f4e3c08bd19fbdfba2dc4f1bff79564",
+            "version": "26.4.0.12-beta"
+        },
+        {
+            "releaseTime": "2026-12-10T22:17:08.955897+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "25d7b3085e5bd2f71939fcc450e85a23f72e2798fd34ea83e4b9c12907b600a3",
+            "version": "26.4.0.11-beta"
+        },
+        {
+            "releaseTime": "2026-12-10T21:49:08.443614+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "6b8c981fd024abc89cbe16ac486348d2d51304979689e7f13fc3985ec3a54ef3",
+            "version": "26.4.0.10-beta"
+        },
+        {
+            "releaseTime": "2026-12-10T16:10:47.373759+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "4830bd1d7cdba6530d668b9fb4bf127d35c66e33a3b48b0324764264a2e81e3f",
+            "version": "26.4.0.9-beta"
+        },
+        {
+            "releaseTime": "2026-12-10T16:06:30.504884+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "66112333a93cf42f6d1b16affc5f1fe8b4e00cf196768d068c912b0da0cd2ab0",
+            "version": "26.4.0.8-beta"
+        },
+        {
+            "releaseTime": "2026-12-10T15:48:48.212033+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "8fd53fd6605776f177552c221d139fabb81aadb8891baee3089d25cbf3d63668",
+            "version": "26.4.0.7-beta"
+        },
+        {
+            "releaseTime": "2026-12-10T15:40:51.314681+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "344dbb953dcff967f61f336ef1cb13e648c27384abfba2784c4d889ab5e56ca3",
+            "version": "26.4.0.6-beta"
+        },
+        {
+            "releaseTime": "2026-12-10T15:29:03.163136+00:00",
+            "requires": [
+                {
+                    "equals": "26.4",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "a53cade63360c5f31947b2f2eab74c7ba230366e1a215cd8973b07d773cb776c",
+            "version": "26.4.0.5-beta"
+        },
+        {
             "releaseTime": "2026-12-09T21:25:26.654035+00:00",
             "requires": [
                 {
