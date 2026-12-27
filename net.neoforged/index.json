@@ -4,6 +4,17 @@
     "uid": "net.neoforged",
     "versions": [
         {
+            "releaseTime": "2026-12-26T23:14:24.215741+00:00",
+            "requires": [
+                {
+                    "equals": "1.21.1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "0f4e84940f334e31cd75e3fffa59ed127df398463a8293dd10dfcb387ba48e97",
+            "version": "21.1.269"
+        },
+        {
             "releaseTime": "2026-12-26T17:18:09.361973+00:00",
             "requires": [
                 {
