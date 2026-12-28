@@ -6,10 +6,10 @@
     ],
     "assetIndex": {
         "id": "34",
-        "sha1": "56132402bccfa768f4c4d8f2a9db1f9df3fa8dfe",
+        "sha1": "c6e3361423de4b9b3b35cef61806a8f7f59dd4a7",
         "size": 597235,
-        "totalSize": 487908546,
-        "url": "https://piston-meta.mojang.com/v1/packages/56132402bccfa768f4c4d8f2a9db1f9df3fa8dfe/34.json"
+        "totalSize": 487923357,
+        "url": "https://piston-meta.mojang.com/v1/packages/c6e3361423de4b9b3b35cef61806a8f7f59dd4a7/34.json"
     },
     "formatVersion": 1,
     "libraries": [
@@ -1168,24 +1168,24 @@
         {
             "downloads": {
                 "artifact": {
-                    "path": "org/lwjgl/lwjgl-shaderc/3.4.3/lwjgl-shaderc-3.4.3.jar",
-                    "sha1": "ba9fbc8fc4d50b3e4b436cc958ddb4abdb05867c",
-                    "size": 153441,
-                    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-shaderc/3.4.3/lwjgl-shaderc-3.4.3.jar"
+                    "path": "org/lwjgl/lwjgl-shaderc/3.4.3-mojang-2026.5-rc1/lwjgl-shaderc-3.4.3-mojang-2026.5-rc1.jar",
+                    "sha1": "8eaf14d8fb9be20f5e8b7da18cec9c71c8783bfa",
+                    "size": 153619,
+                    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-shaderc/3.4.3-mojang-2026.5-rc1/lwjgl-shaderc-3.4.3-mojang-2026.5-rc1.jar"
                 }
             },
-            "name": "org.lwjgl:lwjgl-shaderc:3.4.3"
+            "name": "org.lwjgl:lwjgl-shaderc:3.4.3-mojang-2026.5-rc1"
         },
         {
             "downloads": {
                 "artifact": {
-                    "path": "org/lwjgl/lwjgl-shaderc/3.4.3/lwjgl-shaderc-3.4.3-natives-linux.jar",
-                    "sha1": "037faa5824f75901f4961e56805aedf68e13cf8b",
-                    "size": 3872753,
-                    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-shaderc/3.4.3/lwjgl-shaderc-3.4.3-natives-linux.jar"
+                    "path": "org/lwjgl/lwjgl-shaderc/3.4.3-mojang-2026.5-rc1/lwjgl-shaderc-3.4.3-mojang-2026.5-rc1-natives-linux.jar",
+                    "sha1": "b336e24a6a7819bc169b4667df7866956d636f2f",
+                    "size": 3821747,
+                    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-shaderc/3.4.3-mojang-2026.5-rc1/lwjgl-shaderc-3.4.3-mojang-2026.5-rc1-natives-linux.jar"
                 }
             },
-            "name": "org.lwjgl:lwjgl-shaderc:3.4.3:natives-linux",
+            "name": "org.lwjgl:lwjgl-shaderc:3.4.3-mojang-2026.5-rc1:natives-linux",
             "rules": [
                 {
                     "action": "allow",
@@ -1198,13 +1198,13 @@
         {
             "downloads": {
                 "artifact": {
-                    "path": "org/lwjgl/lwjgl-shaderc/3.4.3/lwjgl-shaderc-3.4.3-natives-macos.jar",
-                    "sha1": "c3c180935dbc3fd2301c4195c1d0eb265537c836",
-                    "size": 2547039,
-                    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-shaderc/3.4.3/lwjgl-shaderc-3.4.3-natives-macos.jar"
+                    "path": "org/lwjgl/lwjgl-shaderc/3.4.3-mojang-2026.5-rc1/lwjgl-shaderc-3.4.3-mojang-2026.5-rc1-natives-macos.jar",
+                    "sha1": "71ae0297743ba944ec0264ffc43c428a2bb07d49",
+                    "size": 2587766,
+                    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-shaderc/3.4.3-mojang-2026.5-rc1/lwjgl-shaderc-3.4.3-mojang-2026.5-rc1-natives-macos.jar"
                 }
             },
-            "name": "org.lwjgl:lwjgl-shaderc:3.4.3:natives-macos",
+            "name": "org.lwjgl:lwjgl-shaderc:3.4.3-mojang-2026.5-rc1:natives-macos",
             "rules": [
                 {
                     "action": "allow",
@@ -1217,13 +1217,13 @@
         {
             "downloads": {
                 "artifact": {
-                    "path": "org/lwjgl/lwjgl-shaderc/3.4.3/lwjgl-shaderc-3.4.3-natives-macos-arm64.jar",
-                    "sha1": "89bf79fc7200f1fa73563c9ab25316723145b4ba",
-                    "size": 2293240,
-                    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-shaderc/3.4.3/lwjgl-shaderc-3.4.3-natives-macos-arm64.jar"
+                    "path": "org/lwjgl/lwjgl-shaderc/3.4.3-mojang-2026.5-rc1/lwjgl-shaderc-3.4.3-mojang-2026.5-rc1-natives-macos-arm64.jar",
+                    "sha1": "574396b77789a6abcd781139147fb22c57290576",
+                    "size": 2334722,
+                    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-shaderc/3.4.3-mojang-2026.5-rc1/lwjgl-shaderc-3.4.3-mojang-2026.5-rc1-natives-macos-arm64.jar"
                 }
             },
-            "name": "org.lwjgl:lwjgl-shaderc:3.4.3:natives-macos-arm64",
+            "name": "org.lwjgl:lwjgl-shaderc:3.4.3-mojang-2026.5-rc1:natives-macos-arm64",
             "rules": [
                 {
                     "action": "allow",
@@ -1236,13 +1236,13 @@
         {
             "downloads": {
                 "artifact": {
-                    "path": "org/lwjgl/lwjgl-shaderc/3.4.3/lwjgl-shaderc-3.4.3-natives-windows.jar",
-                    "sha1": "44266572b8b8b5bbb05e71f13471337ac0d62aba",
-                    "size": 2541979,
-                    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-shaderc/3.4.3/lwjgl-shaderc-3.4.3-natives-windows.jar"
+                    "path": "org/lwjgl/lwjgl-shaderc/3.4.3-mojang-2026.5-rc1/lwjgl-shaderc-3.4.3-mojang-2026.5-rc1-natives-windows.jar",
+                    "sha1": "7cd66fc899b248e383d8f0ca457c7b7a1affcdaf",
+                    "size": 2631546,
+                    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-shaderc/3.4.3-mojang-2026.5-rc1/lwjgl-shaderc-3.4.3-mojang-2026.5-rc1-natives-windows.jar"
                 }
             },
-            "name": "org.lwjgl:lwjgl-shaderc:3.4.3:natives-windows",
+            "name": "org.lwjgl:lwjgl-shaderc:3.4.3-mojang-2026.5-rc1:natives-windows",
             "rules": [
                 {
                     "action": "allow",
@@ -1255,13 +1255,13 @@
         {
             "downloads": {
                 "artifact": {
-                    "path": "org/lwjgl/lwjgl-shaderc/3.4.3/lwjgl-shaderc-3.4.3-natives-windows-arm64.jar",
-                    "sha1": "bb28dabb8b7d8bea1a35de1a2be6aeade0e565d2",
-                    "size": 2359649,
-                    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-shaderc/3.4.3/lwjgl-shaderc-3.4.3-natives-windows-arm64.jar"
+                    "path": "org/lwjgl/lwjgl-shaderc/3.4.3-mojang-2026.5-rc1/lwjgl-shaderc-3.4.3-mojang-2026.5-rc1-natives-windows-arm64.jar",
+                    "sha1": "994328ae6c8a5caa47941fc95f0673af28329810",
+                    "size": 2407404,
+                    "url": "https://libraries.minecraft.net/org/lwjgl/lwjgl-shaderc/3.4.3-mojang-2026.5-rc1/lwjgl-shaderc-3.4.3-mojang-2026.5-rc1-natives-windows-arm64.jar"
                 }
             },
-            "name": "org.lwjgl:lwjgl-shaderc:3.4.3:natives-windows-arm64",
+            "name": "org.lwjgl:lwjgl-shaderc:3.4.3-mojang-2026.5-rc1:natives-windows-arm64",
             "rules": [
                 {
                     "action": "allow",
