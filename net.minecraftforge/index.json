@@ -4,6 +4,53 @@
     "uid": "net.minecraftforge",
     "versions": [
         {
+            "recommended": true,
+            "releaseTime": "2026-12-29T23:34:44+00:00",
+            "requires": [
+                {
+                    "equals": "1.21.1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "11c913ce149cce6f52b80d061d25cd62e84053d1c7f8a5455591610273f43fa1",
+            "version": "52.1.24"
+        },
+        {
+            "recommended": true,
+            "releaseTime": "2026-12-29T23:20:54+00:00",
+            "requires": [
+                {
+                    "equals": "26.1.2",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "803ebe5ec465bb8a4823c3f6c5dce2944e7bf34ead498128f59a43b19435835f",
+            "version": "64.1.9"
+        },
+        {
+            "recommended": true,
+            "releaseTime": "2026-12-29T23:09:07+00:00",
+            "requires": [
+                {
+                    "equals": "26.3",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "fe0e9891b4363cbab82fd77bfbf0a720851959d45782071901a78bf63e81f8bf",
+            "version": "66.1.14"
+        },
+        {
+            "releaseTime": "2026-12-29T23:05:20+00:00",
+            "requires": [
+                {
+                    "equals": "26.4.1",
+                    "uid": "net.minecraft"
+                }
+            ],
+            "sha256": "8c022c89bdfd5bc0b47abb29e608cbb88add47c135b6a5483551764dc4247bd9",
+            "version": "68.0.4"
+        },
+        {
             "releaseTime": "2026-12-24T02:16:43+00:00",
             "requires": [
                 {
@@ -61,7 +108,6 @@
             "version": "67.0.8"
         },
         {
-            "recommended": true,
             "releaseTime": "2026-12-18T20:57:05+00:00",
             "requires": [
                 {
@@ -85,7 +131,6 @@
             "version": "65.1.10"
         },
         {
-            "recommended": true,
             "releaseTime": "2026-12-18T20:47:56+00:00",
             "requires": [
                 {
@@ -109,7 +154,6 @@
             "version": "61.2.6"
         },
         {
-            "recommended": true,
             "releaseTime": "2026-12-18T20:32:38+00:00",
             "requires": [
                 {
